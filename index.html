@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>هدايا مخصّصة بالاسم والصورة | مجموعة أعمال</title>
+<meta name="description" content="مجموعة أعمال في الهدايا المخصّصة: محافظ جلد بحفر الأسماء، دبل وخواتم، ميداليات وصور، مجات سحرية، مرايا بإضاءة، براويز وبوكيهات صور، وسلاسل. كل قطعة بتتعمل على الطلب.">
+<meta name="theme-color" content="#07150f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="هدايا مخصّصة بالاسم والصورة">
+<meta property="og:description" content="محافظ، دبل، ميداليات، مجات، مرايا، براويز وبوكيهات صور. كل قطعة بتتعمل على الطلب بالاسم أو الصورة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#07150f;--green:#0d2b22;--green2:#123a2e;
+  --cream:#f6efe1;--cream2:#e8dcc4;--paper:#fffaf1;
+  --gold:#c9a45c;--gold2:#e8cf95;--line:rgba(201,164,92,.3);
+  --serif:'Amiri','Noto Naskh Arabic',serif;
+  --sans:'Tajawal','Segoe UI',system-ui,sans-serif;
+}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:16px;line-height:1.8;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;z-index:6;pointer-events:none;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.35;margin:0}
+p{margin:0}
+.wrap{width:min(1080px,100% - 44px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-head{position:fixed;inset-inline:0;top:0;z-index:20;padding:14px 0;transition:background .35s,padding .35s,box-shadow .35s}
+.site-head.is-stuck{background:rgba(7,21,15,.82);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line);padding:9px 0}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:26px;height:26px;color:var(--gold);flex:none}
+.brand-txt{font-family:var(--serif);font-size:1.35rem;letter-spacing:.01em;line-height:1}
+.brand-txt small{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.22em;color:var(--gold);margin-top:5px;font-weight:400}
+.head-link{font-size:.82rem;letter-spacing:.06em;color:var(--cream2);border-bottom:1px solid var(--line);padding-bottom:2px}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 46px;isolation:isolate}
+.hero-bg{position:absolute;inset:0;z-index:-2;background:linear-gradient(160deg,#0d2b22,#07150f)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(to top,var(--ink) 4%,rgba(7,21,15,.86) 34%,rgba(7,21,15,.4) 62%,rgba(7,21,15,.55) 84%,rgba(7,21,15,.78) 100%)}
+.hero-inner{max-width:640px}
+.eyebrow{display:flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.28em;color:var(--gold2);margin-bottom:18px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);opacity:.8}
+.hero h1{font-size:clamp(2.5rem,10.5vw,4.6rem);line-height:1.2;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p{color:#e9dfcb;font-size:.98rem;font-weight:300;max-width:36ch;margin-top:16px;line-height:1.95}
+.hero-cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-size:.85rem;letter-spacing:.04em;color:var(--cream);transition:background .3s,border-color .3s}
+.hero-cta:hover,.hero-cta:focus-visible{background:rgba(201,164,92,.14);border-color:var(--gold)}
+.hero-cta svg{width:15px;height:15px;color:var(--gold)}
+
+/* rule */
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);opacity:.65;margin:0 auto}
+.rule::before,.rule::after{content:"";height:1px;flex:1;max-width:120px;background:linear-gradient(to var(--d,left),transparent,var(--gold))}
+.rule svg{width:11px;height:11px;flex:none}
+
+/* intro */
+.intro{padding:64px 0 56px;background:var(--ink)}
+.intro-grid{display:grid;gap:26px}
+.intro-txt h2{font-size:clamp(1.6rem,6.6vw,2.4rem);line-height:1.45}
+.intro-txt p{color:#d9cfba;font-weight:300;margin-top:14px;font-size:.95rem}
+.intro-img{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.intro-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:30px;padding-top:26px;border-top:1px solid rgba(201,164,92,.18)}
+.fact{text-align:center;padding:0 2px}
+.fact svg{width:22px;height:22px;color:var(--gold);margin:0 auto 8px}
+.fact b{display:block;font-family:var(--serif);font-size:.98rem;font-weight:700;margin-bottom:2px}
+.fact span{display:block;font-size:.72rem;color:#b9ae99;line-height:1.6;font-weight:300}
+
+/* catalogue */
+.catalog{background:var(--cream);color:var(--ink);padding:56px 0 64px;position:relative}
+.cat-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:6px}
+.cat-head h2{font-size:clamp(1.7rem,7vw,2.5rem);color:var(--green)}
+.cat-head .count{font-size:.75rem;color:#8a7b60;letter-spacing:.04em;white-space:nowrap;padding-bottom:8px}
+.cat-sub{color:#6f6350;font-size:.88rem;font-weight:300;margin-top:6px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0 12px;margin:0;background:none;box-shadow:none;position:static}
+.filters::-webkit-scrollbar{display:none}
+.chip{flex:none;font-family:var(--sans);font-size:.8rem;color:var(--green);background:transparent;border:1px solid rgba(13,43,34,.22);border-radius:999px;padding:8px 15px;cursor:pointer;transition:.25s;white-space:nowrap}
+.chip:hover{border-color:var(--green)}
+.chip.is-on{background:var(--green);color:var(--cream);border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:6px}
+.card{background:var(--paper);border:1px solid rgba(13,43,34,.1);border-radius:15px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px -14px rgba(13,43,34,.4)}
+.thumb{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--green)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb--art{display:grid;place-items:center;background:
+  radial-gradient(120% 110% at 28% 16%,#f7eeda 0%,#efe3cb 58%,#e2d4b8 100%)}
+.thumb--art::before{content:"";position:absolute;inset:9px;border:1px solid rgba(150,113,52,.26);border-radius:8px}
+.thumb--art::after{content:"";position:absolute;inset:13px;border:1px solid rgba(150,113,52,.12);border-radius:6px}
+.thumb--art svg{width:52px;height:52px;color:#9d7a3a;position:relative;opacity:.9}
+.card-body{padding:11px 12px 14px}
+.card h3{font-size:.98rem;line-height:1.5;color:var(--green)}
+.card p{font-size:.75rem;color:#7a6d58;font-weight:300;line-height:1.7;margin-top:4px}
+.card--feature{grid-column:span 2}
+.card--feature .thumb{aspect-ratio:4/3}
+.card--feature h3{font-size:1.18rem}
+.card--feature p{font-size:.83rem}
+.card--feature .card-body{padding:14px 16px 18px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.gal img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1.1}
+.zoom{cursor:zoom-in}
+.badge{position:absolute;inset-inline-start:10px;bottom:10px;background:rgba(7,21,15,.72);backdrop-filter:blur(6px);color:var(--gold2);font-size:.62rem;letter-spacing:.14em;padding:5px 9px;border-radius:999px;border:1px solid rgba(201,164,92,.3)}
+
+/* order */
+.order{background:linear-gradient(180deg,var(--green) 0%,var(--ink) 100%);padding:58px 0 60px;text-align:center;position:relative;overflow:hidden}
+.order::before{content:"";position:absolute;inset-inline:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5}
+.order h2{font-size:clamp(1.7rem,7vw,2.4rem);color:var(--cream)}
+.order p{color:#d6cbb6;font-weight:300;font-size:.94rem;max-width:44ch;margin:14px auto 0}
+.steps{display:grid;gap:10px;margin-top:28px;text-align:start}
+.step{display:flex;gap:14px;align-items:flex-start;background:rgba(255,250,241,.045);border:1px solid rgba(201,164,92,.16);border-radius:14px;padding:14px 16px}
+.step b{font-family:var(--serif);color:var(--gold2);font-size:1.05rem;flex:none;min-width:1.4em}
+.step span{font-size:.83rem;color:#d6cbb6;font-weight:300;line-height:1.7}
+
+/* footer */
+.site-foot{padding:34px 0 40px;background:var(--ink);border-top:1px solid rgba(201,164,92,.14)}
+.foot-in{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.foot-brand{display:flex;align-items:center;gap:9px;color:var(--gold)}
+.foot-brand svg{width:20px;height:20px}
+.foot-brand span{font-family:var(--serif);font-size:1.1rem;color:var(--cream)}
+.site-foot p{font-size:.72rem;color:#8d8474;font-weight:300}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:40;background:rgba(4,12,9,.94);display:none;place-items:center;padding:20px}
+.lb.is-open{display:grid}
+.lb img{max-width:100%;max-height:86vh;border-radius:12px;border:1px solid rgba(201,164,92,.35)}
+.lb button{position:absolute;top:14px;inset-inline-end:14px;background:none;border:1px solid var(--line);color:var(--cream);width:40px;height:40px;border-radius:50%;font-size:1.2rem;cursor:pointer}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+@media (min-width:640px){
+  .intro-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:34px}
+  .intro-img img{aspect-ratio:4/4.2}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .grid{gap:16px}
+  .card-body{padding:14px 16px 18px}
+  .card h3{font-size:1.05rem}
+  .card p{font-size:.8rem}
+}
+@media (min-width:900px){
+  .hero{padding-bottom:64px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .card--feature{grid-column:span 1}
+  .card--feature .thumb{aspect-ratio:1/1}
+  .card--feature h3{font-size:1.08rem}
+  .card--feature p{font-size:.8rem}
+  .catalog{padding:76px 0 84px}
+  .intro{padding:84px 0 76px}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden"><defs><symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.6A2.6 2.6 0 0 1 5.6 6H19a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5.6A2.6 2.6 0 0 1 3 16.4Z"/><path d="M3 8.6V7.2A1.7 1.7 0 0 1 4.7 5.5H17"/><circle cx="16.4" cy="12.6" r="1.1"/></symbol><symbol id="i-ring" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14.2" r="5.9"/><path d="M9.1 8.3 12 3.9l2.9 4.4"/><path d="M9.1 8.3h5.8"/></symbol><symbol id="i-medal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15" r="5.6"/><path d="M8 3.9h8l-2.1 5.6H10.1Z"/></symbol><symbol id="i-mug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M4.6 7.2h11.2v7.9a4.1 4.1 0 0 1-4.1 4.1H8.7a4.1 4.1 0 0 1-4.1-4.1Z"/><path d="M15.8 9.2h1.7a2.5 2.5 0 0 1 0 5h-1.7"/></symbol><symbol id="i-frame" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><rect x="3.8" y="3.8" width="16.4" height="16.4" rx="1.6"/><rect x="7.4" y="7.4" width="9.2" height="9.2" rx="1"/></symbol><symbol id="i-chain" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.2" cy="15" r="4.2"/><circle cx="14.8" cy="9" r="4.2"/></symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 14.9A7.1 7.1 0 0 1 9.4 6.4a7.1 7.1 0 1 0 8.4 8.5Z"/><path d="M16.1 4.2l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7Z"/></symbol><symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="9.2" width="16" height="10.6" rx="1.4"/><path d="M2.6 9.2h18.8"/><path d="M12 9.2v10.6"/><path d="M12 9.2C10 9.2 7.3 8.1 8.1 6.2 8.8 4.5 11.5 5.4 12 9.2Zm0 0c2 0 4.7-1.1 3.9-3C15.2 4.5 12.5 5.4 12 9.2Z"/></symbol><symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1-4.2L15.6 5.2a2 2 0 0 1 2.8 0l.4.4a2 2 0 0 1 0 2.8L8.2 19Z"/><path d="M14.2 6.6l3.2 3.2"/></symbol><symbol id="i-photo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="5.2" width="16.8" height="13.6" rx="1.6"/><circle cx="9" cy="10.4" r="1.7"/><path d="M4.4 17.4 9.6 12.6l3.2 3 2.6-2.2 4 3.4"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.4 14.8 9l7 2.8-7 2.8L12 21.4 9.2 14.6l-7-2.8 7-2.8Z"/></symbol></defs></svg>
+<header class="site-head" id="siteHead">
+  <div class="wrap head-in">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg>
+      <span class="brand-txt">هدايا<small>مخصّصة بالاسم والصورة</small></span>
+    </a>
+    <a class="head-link" href="#work">الأعمال</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <div class="hero-bg" role="img" aria-label="بوكيه ورد أبيض ووردي متغلّف كهدية"></div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow">مجموعة أعمال</div>
+    <h1>كل هدية<br>ليها <em>اسم</em><br>وذكرى</h1>
+    <p>محافظ جلد بحفر الأسماء، دبل وخواتم، ميداليات وصور، مجات سحرية ومرايا بإضاءة… كل قطعة بتتعمل على الطلب، وبتحمل حاجة من اللي بتحبهم.</p>
+    <a class="hero-cta" href="#work">اتفرج على الأعمال
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+    </a>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <div class="intro-grid reveal">
+      <div class="intro-txt">
+        <h2>الهدية اللي بتفضل<br>لأنها مخصّصة</h2>
+        <p>الشغل هنا مش منتج جاهز على رف. اسم بيتحفر، صورة بتتطبع، وورد بيتلمّ في بوكيه… كل قطعة بتتعمل على ذوق اللي هتتقدم له، عشان تفضل معاه.</p>
+      </div>
+      <figure class="intro-img" style="margin:0">
+        <img data-k="bouquet-photo-frame.jpg" alt="بوكيهات صور مغلّفة بالأزرق وجنبها قلب صور معلّق" loading="lazy" decoding="async">
+      </figure>
+    </div>
+    <div class="facts reveal">
+      <div class="fact"><svg aria-hidden="true"><use href="#i-pen"/></svg><b>حفر بالاسم</b><span>اسم أو خط عربي على الجلد والمعدن</span></div>
+      <div class="fact"><svg aria-hidden="true"><use href="#i-photo"/></svg><b>صور مطبوعة</b><span>صوركم على المجات والميداليات والبراويز</span></div>
+      <div class="fact"><svg aria-hidden="true"><use href="#i-gift"/></svg><b>تغليف هدية</b><span>القطعة بتطلع مغلّفة وجاهزة</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="catalog" id="work">
+  <div class="wrap">
+    <div class="cat-head reveal">
+      <h2>الأعمال</h2>
+      <div class="count">61 قطعة</div>
+    </div>
+    <p class="cat-sub reveal">اختار من الأقسام، وشوف كل قطعة ووصفها.</p>
+    <div class="filters" role="tablist" aria-label="أقسام الأعمال">
+<button class="chip is-on" type="button" data-cat="all">الكل</button>
+<button class="chip" type="button" data-cat="frame">بوكيهات وورد</button>
+<button class="chip" type="button" data-cat="gift">بوكسات هدايا</button>
+<button class="chip" type="button" data-cat="wallet">محافظ وحفر</button>
+<button class="chip" type="button" data-cat="mug">مجات وأكواب</button>
+<button class="chip" type="button" data-cat="photo">براويز وصور</button>
+<button class="chip" type="button" data-cat="pen">هدايا رجالي</button>
+<button class="chip" type="button" data-cat="chain">سلاسل وميداليات</button>
+<button class="chip" type="button" data-cat="moon">ديكور ورمضان</button>
+    </div>
+    <div class="grid">
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="card-message.jpg" alt="كارت مطبوع برسالة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>كارت رسالة مطبوع</h3><p>كارت مطبوع برسالة أو دعاء تختاره، بيتحط جوه المحفظة أو مع الهدية.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-rings-black.jpg" alt="طقم خواتم سوداء" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>طقم خواتم سوداء</h3><p>طقم خواتم بتصميم مطفي، شكل شبابي وسهل التنسيق.</p></div></article>
+<article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-b.jpg" alt="محفظة جلد بحفر اسم وصورة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محفظة بحفر اسم وصورة</h3><p>محفظة جلد بحفر الاسم ومعاه صورة أو تاريخ على الوش.</p></div></article>
+<article class="card reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="box-dried.jpg" alt="بوكس خشب بالورد المجفف والأسماء" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس ورد مجفف</h3><p>بوكس خشب فيه ورد مجفف والأسماء والتاريخ محفورين على الغطا.</p></div></article>
+<article class="card reveal" data-cat="chain"><div class="thumb"><img class="zoom" data-k="acc-necklace.jpg" alt="عقد أكريليك بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>عقد اسم أكريليك</h3><p>عقد أكريليك بحفر الاسم بخط عربي، خفيف على الرقبة.</p></div></article>
+<article class="card reveal" data-cat="moon"><div class="thumb"><img class="zoom" data-k="deco-ramadan-gold.jpg" alt="ديكور رمضان ذهبي" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ديكور رمضان ذهبي</h3><p>هلال ومسجد بحفر ذهبي على ستاند.</p></div></article>
+<article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-c.jpg" alt="محافظ جلد بحفر أسماء عربية" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محفظة بحفر اسم عربي</h3><p>اسم عربي بخط أنيق محفور على المحفظة، أسود أو بني.</p></div></article>
+<article class="card reveal" data-cat="moon"><div class="thumb"><img class="zoom" data-k="deco-ramadan-arch.jpg" alt="قوس أكريليك ذهبي بحفر مسجد" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>قوس رمضان أكريليك</h3><p>قوس أكريليك ذهبي بحفر المسجد، للطربيزة أو الرف.</p></div></article>
+<article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-tumbler.jpg" alt="ترمس بحفر ليزر" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ترمس بحفر ليزر</h3><p>ترمس ستانلس بحفر الاسم أو الرسمة، بيحفظ السخونة طول اليوم.</p></div></article>
+<article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-pen.jpg" alt="محفظة وقلم بحفر الاسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محفظة وقلم بحفر الاسم</h3><p>محفظة جلد وقلم بحفر الاسم، طقم هدية رجالي.</p></div></article>
+<article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-glasses.jpg" alt="كوبين زجاج بحفر الأسماء" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>كوبيات زجاج كابلز</h3><p>كوبين زجاج بحفر الأسماء أو رسالة صغيرة.</p></div></article>
+<article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-tall.jpg" alt="ترمس طويل بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ترمس طويل</h3><p>ترمس طويل بحفر اسم بخط كبير، شكله فخم على المكتب.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-quotes.jpg" alt="لوحات براويز باقتباسات" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>لوحات اقتباسات</h3><p>براويز فيها اقتباس بخط عربي أو صورة، تتعلّق زي ما هي.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-gold-frames.jpg" alt="براويز ذهبية بصور" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>براويز ذهبية بصور</h3><p>ثلاث براويز بإطار ذهبي بصورك، تتنسق على الحيطة كوحدة.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-wall-art.jpg" alt="لوحات فنية بإطار" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>لوحات فنية للحيطة</h3><p>لوحات مطبوعة بإطار، تختار الصورة أو الرسمة.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-wheel.jpg" alt="عجلة صور خشب بالورد المجفف" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>عجلة صور خشب</h3><p>عجلة خشب بتلف فيها كذا صورة مع ورد مجفف.</p></div></article>
+<article class="card reveal" data-cat="moon"><div class="thumb"><img class="zoom" data-k="deco-crescent.jpg" alt="هلال أكريليك رمضان كريم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>هلال رمضان كريم</h3><p>هلال أكريليك بحفر «رمضان كريم» على ستاند خشب.</p></div></article>
+<article class="card reveal" data-cat="moon"><div class="thumb"><img class="zoom" data-k="deco-ramadan-wood.jpg" alt="لوحة خشب رمضان كريم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>لوحة رمضان كريم</h3><p>لوحة خشب بتصميم مسجد وهلال ونجمة.</p></div></article>
+<article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-d.jpg" alt="محفظة بحفر بورتريه" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محفظة بحفر بورتريه</h3><p>صورة شخصية محفورة على المحفظة بخطوط دقيقة.</p></div></article>
+<article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-set2.jpg" alt="طقم محافظ بحفر أسماء عربية" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>طقم محافظ بأسماء عربية</h3><p>أكثر من محفظة بأسماء مختلفة، كل واحدة بحفر خط أنيق.</p></div></article>
+<article class="card card--feature reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-a.jpg" alt="بوكس هدايا فيه محفظة وساعة وعطر" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس محفظة وساعة وعطر</h3><p>محفظة بحفر الاسم وساعة وعطر ووردة، مرتبين في بوكس جاهز للإهداء.</p></div></article>
+<article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-e.jpg" alt="بوكس هدايا فيه براويز وصور" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس صور وبراويز</h3><p>بوكس خشب فيه براويز وصور وورد مجفف، كل حاجة متنسقة جوه.</p></div></article>
+<article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-f.jpg" alt="بوكس هدايا فيه ساعة وبراويز صور" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس ساعة وصور</h3><p>ساعة وبراويز صور في بوكس واحد، للذكرى اللي عايز تحتفل بيها.</p></div></article>
+<article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-c.jpg" alt="بوكس هدايا محفظة ومج وعطر" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس محفظة ومج وعطر</h3><p>محفظة بحفر الاسم ومج وعطر في بوكس واحد. هدية عملية بتتفضل مفتوحة.</p></div></article>
+<article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-b.jpg" alt="بوكس هدايا رجالي محفظة وحزام وساعة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس محفظة وحزام وساعة</h3><p>طقم رجالي كامل: محفظة وحزام وساعة، كلهم بحفر الاسم.</p></div></article>
+<article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-d.jpg" alt="بوكس هدايا محفظة وساعة وعطر" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس محفظة وساعة</h3><p>محفظة بحفر الاسم وساعة وعطر في بوكس هدية مرتب.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-pens.jpg" alt="بنس معدني بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بنس بحفر اسم</h3><p>بنس معدني بحفر اسم بخط عربي واضح.</p></div></article>
+<article class="card reveal" data-cat="moon"><div class="thumb"><img class="zoom" data-k="deco-crescent-names.jpg" alt="هلال خشب بحفر أسماء" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>هلال بحفر أسماء</h3><p>هلال خشب بحفر الأسماء وشمع صغيرة على ستاند.</p></div></article>
+<article class="card reveal" data-cat="chain"><div class="thumb"><img class="zoom" data-k="acc-keychain-rose.jpg" alt="ميدالية أكريليك وردة بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ميدالية بحفر الاسم</h3><p>اسم محفور على ميدالية، تتحط على المفتاح أو الشنطة.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-rings-engraved.jpg" alt="خواتم بحفر الأسماء والتاريخ" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>خواتم بحفر الأسماء</h3><p>خاتم أو دبل بحفر الأسماء والتاريخ من جوه.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-rings-silver.jpg" alt="دبل فضة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>دبل فضة</h3><p>دبل فضة بتصميم ناعم، للخطوبة أو الذكرى السنوية.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-canvas.jpg" alt="كانفس كولاج صور" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>كولاج صور مطبوعة</h3><p>صورك مطبوعة ومترتبة على الحيطة كوحدة واحدة.</p></div></article>
+<article class="card reveal" data-cat="chain"><div class="thumb"><img class="zoom" data-k="acc-keychain-photos.jpg" alt="ميداليات صور" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ميداليات صور</h3><p>ميداليات فيها صور صغيرة، تختار الصور والعدد للتوزيع في المناسبات.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-lighter.jpg" alt="ولاعة بحفر اسم وإطار ذهبي" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ولاعة بحفر اسم</h3><p>ولاعة بحفر الاسم وإطار ذهبي.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-bracelet.jpg" alt="إسوارة رجالي بحفر" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>إسوارة رجالي</h3><p>إسوارة ستانلس بحفر أو طباعة صورة، بتتلبس كل يوم.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-lighter-big.jpg" alt="ولاعة بحفر اسم كبير" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ولاعة بحفر كبير</h3><p>ولاعة بحفر اسم بخط كبير وتفاصيل ذهبية.</p></div></article>
+<article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-f.jpg" alt="محافظ بحفر اسم وصورة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محافظ مع صور</h3><p>محفظة بحفر الاسم وصورة الشخص على الوش التاني.</p></div></article>
+<article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-h.jpg" alt="بوكس هدايا فيه ترمس ومج مطبوعين" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس ترمس ومج</h3><p>ترمس ومج مطبوعين باسم أو صورة، في بوكس هدية.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-wrapped.jpg" alt="تغليف هدايا بشريط" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>تغليف هدايا</h3><p>تغليف بشريط وكرت، بيكمّل الهدية ويوصلها جاهزة.</p></div></article>
+<article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-g.jpg" alt="بوكس هدايا محفظة وساعة وترمس" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس محفظة وساعة وترمس</h3><p>محفظة وساعة وترمس بحفر الاسم، في بوكس هدية.</p></div></article>
+<article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-set.jpg" alt="طقم ترمس بحفر الاسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>طقم ترمس</h3><p>طقم ترمس بحفر الاسم، مناسب للفريق أو الهدايا الجماعية.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-belt.jpg" alt="حزام جلد بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>حزام جلد بحفر الاسم</h3><p>حزام جلد بحفر الاسم عليه، ومقاسه بيتظبط حسب الطلب.</p></div></article>
+<article class="card reveal" data-cat="chain"><div class="thumb"><img class="zoom" data-k="acc-keychain-pink.jpg" alt="ميدالية أكريليك وردي بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ميدالية اسم وردي</h3><p>ميدالية أكريليك وردي بحفر الاسم، هدية صغيرة مع أي حاجة.</p></div></article>
+<article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-e.jpg" alt="محافظ جلد بألوان مختلفة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محافظ بألوان مختلفة</h3><p>نفس الحفر بدرجات جلد مختلفة، تختار اللون اللي يناسبه.</p></div></article>
+<article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-couple.jpg" alt="مجين كابلز بحفر الأسماء" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>مجات كابلز</h3><p>مجين بحفر الأسماء بشكل كارتوني لطيف، بيكملوا بعض.</p></div></article>
+<article class="card card--feature reveal" data-cat="moon"><div class="thumb"><img class="zoom" data-k="deco-mirror.jpg" alt="مراية سحرية بإضاءة وصورة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>مراية سحرية</h3><p>مراية بتعرض صورة أو رسالة لما النور ييجي عليها. تحفة على التسريحة.</p></div></article>
+<article class="card card--feature reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-a.jpg" alt="محفظة جلد بحفر اسم ورسمة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محفظة جلد بحفر اسم ورسمة</h3><p>محفظة جلد بحفر الاسم مع رسمة كرتونية على الغطا. الحفر ثابت مش بيتشال.</p></div></article>
+<article class="card reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="bouquet-natural.jpg" alt="بوكيه ورد طبيعي" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكيه ورد طبيعي</h3><p>ورد طبيعي متنسّق بإيد ومتغلّف بشكل أنيق، بيوصل طازة.</p></div></article>
+<article class="card reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="bouquet-satin-red.jpg" alt="بوكيه ورد ستان أحمر" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكيه ورد ستان</h3><p>ورد ستان أحمر بتغليف أسود وشريط، بيفضل شكله زي أول يوم.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-notebook.jpg" alt="نوتة ذكريات بغلاف مطبوع" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>نوتة الذكريات</h3><p>نوتة سلك بغلاف مطبوع حسب الطلب، تختار الرسمة والاسم.</p></div></article>
+<article class="card card--feature reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="bouquet-photo-sticks.jpg" alt="بوكيه صور على أعواد خشب" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكيه صور على أعواد خشب</h3><p>ورد مجفف وفي وسطه صور صغيرة على أعواد خشب. الورد والذكرى في هدية واحدة.</p></div></article>
+<article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-xmas.jpg" alt="مجات رأس السنة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>مجات رأس السنة</h3><p>مجات برسومات رأس السنة والأسماء، للموسم والتوزيع.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-frame-photo.jpg" alt="برواز صور خشبي" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>برواز صور خشبي</h3><p>برواز بحجم مناسب لصورة واحدة كبيرة، خشب أو أسود.</p></div></article>
+<article class="card reveal" data-cat="chain"><div class="thumb"><img class="zoom" data-k="acc-necklace-photo.jpg" alt="سلسلة دائرية بحفر اسم وصورة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>سلسلة بحفر اسم وصورة</h3><p>ميدالية دائرية بحفر الاسم على وش وصورة على الوش التاني.</p></div></article>
+<article class="card card--feature reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-magic.jpg" alt="مجات سحرية ظهرت عليها الصور" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>مج سحري حراري</h3><p>مج غامق، وبمجرد ما تحط فيه سخن الصورة أو الاسم بيظهر.</p></div></article>
+<article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-frame-engraved.jpg" alt="برواز خشب محفور بجملة وصورة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>برواز محفور بجملة</h3><p>برواز خشب محفور بالليزر بجملة تختارها ومعاها الصورة.</p></div></article>
+<article class="card reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="bouquet-71.jpg" alt="بوكيه ورد أبيض ووردي" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكيه ورد أبيض ووردي</h3><p>ورد أبيض ووردي بلون هادي، متغلّف ومتنسّق كهدية.</p></div></article>
+<article class="card card--feature reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-collage-frame.jpg" alt="برواز كولاج صور 30×40 بجملة محفورة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>برواز كولاج 30×40</h3><p>كل صورك في برواز واحد 30×40، ومعاهم جملة محفورة تحت.</p></div></article>
+<article class="card reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="bouquet-photo-white.jpg" alt="بوكيه صور متغلّف بشريط أبيض" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكيه صور بالشريط الأبيض</h3><p>صوركم مطبوعة ومترتبة على شكل بوكيه ورد، متغلّف بشريط ساتان.</p></div></article>
+<article class="card reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="bouquet-photo-frame.jpg" alt="بوكيه صور أزرق مع برواز كولاج" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكيه صور أزرق مع برواز</h3><p>بوكيه صور أزرق ومعاه برواز كولاج بنفس الصور.</p></div></article>
+<article class="card reveal" data-cat="frame"><div class="thumb"><img class="zoom" data-k="bouquet-photo-blue.jpg" alt="بوكيهين صور ستان أزرق" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكيه صور ستان أزرق</h3><p>بوكيهين صور بتغليف ستان أزرق، تختار الصور وعددها.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="order">
+  <div class="wrap">
+    <h2>تحب حاجة مخصّصة؟</h2>
+    <p>كل قطعة هنا بتتعمل على الطلب، مش مخزّنة ولا جاهزة.</p>
+    <div class="steps">
+      <div class="step"><b>١</b><span>تختار القطعة اللي عجبتك من الأعمال</span></div>
+      <div class="step"><b>٢</b><span>تبعت الاسم أو الصورة اللي تتكتب عليها</span></div>
+      <div class="step"><b>٣</b><span>تستلمها مغلّفة وجاهزة تتقدّم كهدية</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand"><svg aria-hidden="true"><use href="#i-star"/></svg><span>هدايا</span></div>
+    <p>مجموعة أعمال في الهدايا المخصّصة · ٢٠٢٦</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="صورة أكبر">
+  <button type="button" aria-label="إغلاق">✕</button>
+  <img alt="">
+</div>
+
+<script>
+(function(){
+  var head = document.getElementById('siteHead');
+  var root = document.documentElement;
+  var setHeadH = function(){ root.style.setProperty('--head-h', head.offsetHeight + 'px'); };
+  var onScroll = function(){
+    head.classList.toggle('is-stuck', window.scrollY > 24);
+    setHeadH();
+  };
+  setHeadH();
+  window.addEventListener('resize', setHeadH);
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items = document.querySelectorAll('.reveal');
+  if (reduce || !('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('is-in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, {rootMargin:'0px 0px -6% 0px', threshold:0.06});
+    items.forEach(function(el, i){ el.style.transitionDelay = (i % 3) * 70 + 'ms'; io.observe(el); });
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.toggle('is-on', c === chip); });
+      var key = chip.dataset.cat;
+      cards.forEach(function(card){
+        var show = key === 'all' || card.dataset.cat === key;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('.zoom').forEach(function(img){
+    img.addEventListener('click', function(){
+      lbImg.src = img.currentSrc || img.src;
+      lbImg.alt = img.alt || '';
+      lb.classList.add('is-open');
+    });
+  });
+  lb.addEventListener('click', function(e){
+    if (e.target === lb || e.target.tagName === 'BUTTON') lb.classList.remove('is-open');
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') lb.classList.remove('is-open');
+  });
+})();
+</script>
+<script src="photos1.js"></script>
+<script src="photos2.js"></script>
+<script src="photos3.js"></script>
+<script>
+(function(){
+  var M={};
+  [window.PH1,window.PH2,window.PH3].forEach(function(o){ if(o) for(var k in o) M[k]=o[k]; });
+  var n=0;
+  document.querySelectorAll('[data-k]').forEach(function(el){
+    var k=el.getAttribute('data-k'); if(M[k]){ el.src=M[k]; n++; }
+  });
+  var hb=document.querySelector('.hero-bg'); if(hb&&M['hero.jpg']) hb.style.backgroundImage='url('+M['hero.jpg']+')';
+  console.log('photos bound',n);
+})();
+</script>
+</body>
+</html>
