@@ -51,7 +51,7 @@ p{margin:0}
 .eyebrow::before{content:"";width:34px;height:1px;background:var(--gold);opacity:.8}
 .hero h1{font-size:clamp(2.5rem,10.5vw,4.6rem);line-height:1.2;letter-spacing:-.01em}
 .hero h1 em{font-style:normal;color:var(--gold2)}
-.hero p{color:#e9dfcb;font-size:.98rem;font-weight:300;max-width:36ch;margin-top:16px;line-height:1.95}
+.hero p{color:#f2e9d6;font-size:1.02rem;font-weight:400;max-width:34ch;margin-top:16px;line-height:1.95;text-shadow:0 1px 14px rgba(7,21,15,.75)}
 .hero-cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;border:1px solid var(--line);border-radius:999px;padding:12px 22px;font-size:.85rem;letter-spacing:.04em;color:var(--cream);transition:background .3s,border-color .3s}
 .hero-cta:hover,.hero-cta:focus-visible{background:rgba(201,164,92,.14);border-color:var(--gold)}
 .hero-cta svg{width:15px;height:15px;color:var(--gold)}
@@ -65,7 +65,7 @@ p{margin:0}
 .intro{padding:64px 0 56px;background:var(--ink)}
 .intro-grid{display:grid;gap:26px}
 .intro-txt h2{font-size:clamp(1.6rem,6.6vw,2.4rem);line-height:1.45}
-.intro-txt p{color:#d9cfba;font-weight:300;margin-top:14px;font-size:.95rem}
+.intro-txt p{color:#ded4c0;font-weight:400;margin-top:14px;font-size:.95rem}
 .intro-img{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
 .intro-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.4}
 .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:30px;padding-top:26px;border-top:1px solid rgba(201,164,92,.18)}
@@ -262,7 +262,7 @@ p{margin:0}
 <article class="card reveal" data-cat="photo"><div class="thumb"><img class="zoom" data-k="print-wrapped.jpg" alt="تغليف هدايا بشريط" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>تغليف هدايا</h3><p>تغليف بشريط وكرت، بيكمّل الهدية ويوصلها جاهزة.</p></div></article>
 <article class="card reveal" data-cat="gift"><div class="thumb"><img class="zoom" data-k="box-g.jpg" alt="بوكس هدايا محفظة وساعة وترمس" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>بوكس محفظة وساعة وترمس</h3><p>محفظة وساعة وترمس بحفر الاسم، في بوكس هدية.</p></div></article>
 <article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-set.jpg" alt="طقم ترمس بحفر الاسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>طقم ترمس</h3><p>طقم ترمس بحفر الاسم، مناسب للفريق أو الهدايا الجماعية.</p></div></article>
-<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-belt.jpg" alt="حزام جلد بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>حزام جلد بحفر الاسم</h3><p>حزام جلد بحفر الاسم عليه، ومقاسه بيتظبط حسب الطلب.</p></div></article>
+<article class="card reveal" data-cat="pen"><div class="thumb"><img class="zoom" data-k="men-belt.jpg" alt="حزام جلد بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>حزام جلد بحفر الاسم</h3><p>حزام جلد بحفر الاسم، ومقاسه بيتظبط حسب الطلب.</p></div></article>
 <article class="card reveal" data-cat="chain"><div class="thumb"><img class="zoom" data-k="acc-keychain-pink.jpg" alt="ميدالية أكريليك وردي بحفر اسم" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>ميدالية اسم وردي</h3><p>ميدالية أكريليك وردي بحفر الاسم، هدية صغيرة مع أي حاجة.</p></div></article>
 <article class="card reveal" data-cat="wallet"><div class="thumb"><img class="zoom" data-k="wallet-e.jpg" alt="محافظ جلد بألوان مختلفة" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>محافظ بألوان مختلفة</h3><p>نفس الحفر بدرجات جلد مختلفة، تختار اللون اللي يناسبه.</p></div></article>
 <article class="card reveal" data-cat="mug"><div class="thumb"><img class="zoom" data-k="mug-couple.jpg" alt="مجين كابلز بحفر الأسماء" loading="lazy" decoding="async"><span class="badge">من الشغل</span></div><div class="card-body"><h3>مجات كابلز</h3><p>مجين بحفر الأسماء بشكل كارتوني لطيف، بيكملوا بعض.</p></div></article>
@@ -378,7 +378,6 @@ p{margin:0}
     var k=el.getAttribute('data-k'); if(M[k]){ el.src=M[k]; n++; }
   });
   var hb=document.querySelector('.hero-bg'); if(hb&&M['hero.jpg']) hb.style.backgroundImage='url('+M['hero.jpg']+')';
-  console.log('photos bound',n);
 })();
 </script>
 </body>
