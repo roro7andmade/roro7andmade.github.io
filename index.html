@@ -271,7 +271,7 @@ html{overflow-x:hidden;overflow-x:clip}
         <p class="lead">بوكسات جاهزة، محافظ وبراويز ومجات بحفر الاسم. اختار اللي يعجبك، وابعتلنا على واتساب نأكد السعر والتفاصيل.</p>
         <div class="hero-cta">
           <a class="btn solid" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA" target="_blank" rel="noopener">كلمنا على واتساب</a>
-          <a class="btn ghost" href="#ready">شوف البوكسات الجاهزة</a>
+          <a class="btn ghost" href="#catalog" id="readyCta">شوف البوكسات الجاهزة</a>
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
@@ -312,15 +312,6 @@ html{overflow-x:hidden;overflow-x:clip}
     </div>
   </section>
 
-  <section class="sec" id="ready">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>بوكسات جاهزة</h2>
-        <p>بوكسات متجهزة بالفعل، ومحتوى كل بوكس مكتوب على الكارت.</p>
-      </div>
-      <div class="grid" id="readyGrid"></div>
-    </div>
-  </section>
 
   <section class="band">
     <div class="wrap band-in">
@@ -494,9 +485,11 @@ const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
 
   /* ---------- ready section ---------- */
   var readyGrid = $('#readyGrid');
-  PRODUCTS.filter(function (p) { return p.ready; }).forEach(function (p) {
-    readyGrid.appendChild(card(p, { contents: true }));
-  });
+  if (readyGrid) {
+    PRODUCTS.filter(function (p) { return p.ready; }).forEach(function (p) {
+      readyGrid.appendChild(card(p, { contents: true }));
+    });
+  }
 
   /* ---------- chips ---------- */
   var chips = $('#chips');
@@ -505,16 +498,20 @@ const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
     b.type = 'button';
     b.dataset.cat = c.k;
     b.setAttribute('aria-pressed', c.k === 'all' ? 'true' : 'false');
-    b.addEventListener('click', function () {
-      state.cat = c.k;
-      Array.prototype.forEach.call(chips.children, function (x) {
-        x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-      });
-      render(true);
-      scrollToCatalog();
-    });
+    b.addEventListener('click', function () { setCat(c.k); });
     chips.appendChild(b);
   });
+
+  function setCat(k) {
+    state.cat = k;
+    Array.prototype.forEach.call(chips.children, function (x) {
+      x.setAttribute('aria-pressed', x.dataset.cat === k ? 'true' : 'false');
+    });
+    render(true);
+    scrollToCatalog();
+  }
+  var readyCta = $('#readyCta');
+  if (readyCta) readyCta.addEventListener('click', function (e) { e.preventDefault(); setCat('ready'); });
 
   /* drag the chip row sideways on desktop */
   (function () {
