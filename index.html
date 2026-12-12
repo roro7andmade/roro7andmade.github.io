@@ -538,32 +538,11 @@ const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
     var btn = $('#devBtn'), menu = $('#devMenu');
     if (!btn || !menu) return;
     function close() { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
-    function revealCredit() {
-      var sig = document.querySelector('.foot-sig');
-      if (!sig) return;
-      var tries = 0;
-      function inside() {
-        var r = sig.getBoundingClientRect();
-        return r.top >= 8 && r.bottom <= window.innerHeight - 8;
-      }
-      function settle() {
-        if (inside() || tries >= 10) return;
-        var r = sig.getBoundingClientRect();
-        var delta = Math.round(r.bottom - window.innerHeight + 28);
-        tries++;
-        window.scrollBy({ top: delta, behavior: tries === 1 ? 'smooth' : 'instant' });
-        setTimeout(settle, tries === 1 ? 900 : 350);
-      }
-      try { sig.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
-      catch (err) { sig.scrollIntoView(); }
-      setTimeout(settle, 900);
-    }
     btn.addEventListener('click', function (e) {
       e.stopPropagation();
       var open = !menu.classList.contains('open');
       menu.classList.toggle('open', open);
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      if (open) revealCredit();
     });
     document.addEventListener('click', function (e) {
       if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) close();
