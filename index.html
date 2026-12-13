@@ -887,5 +887,56 @@ const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
 })();
 
 </script>
+<script data-goatcounter="https://roro7andmade.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+<script>
+/* GoatCounter events: whatsapp-order + product-open-<id> */
+(function () {
+  function gc(path, title) {
+    var tries = 0;
+    (function go() {
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: path, title: title || undefined, event: true });
+        return;
+      }
+      if (tries++ < 50) setTimeout(go, 100);
+    })();
+  }
+  function productId(name) {
+    try {
+      for (var i = 0; i < PRODUCTS.length; i++) {
+        if (PRODUCTS[i].name === name) return PRODUCTS[i].id;
+      }
+    } catch (e) {}
+    return "";
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target;
+    if (!t || !t.closest) return;
+    var a = t.closest('a[href*="wa.me"], a[href*="whatsapp"]');
+    if (a) {
+      var title = "";
+      if (a.id === "cartSend") title = "cart-order";
+      else if (a.id === "sheetWa") {
+        var sn = document.getElementById("sheetName");
+        title = sn ? sn.textContent.trim() : "";
+      } else {
+        var card = a.closest(".card");
+        var h3 = card ? card.querySelector("h3") : null;
+        title = h3 ? h3.textContent.trim() : (a.getAttribute("aria-label") || a.textContent || "").trim();
+      }
+      gc("whatsapp-order", title);
+      return;
+    }
+    var opener = t.closest(".card-media, .card .btn.line");
+    if (!opener) return;
+    var card2 = opener.closest(".card");
+    var h3b = card2 ? card2.querySelector("h3") : null;
+    var nm = h3b ? h3b.textContent.trim() : "";
+    var pid = nm ? productId(nm) : "";
+    gc("product-open-" + (pid || "unknown"), nm || undefined);
+  }, true);
+})();
+</script>
 </body>
 </html>
