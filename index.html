@@ -173,6 +173,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 .social a{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid rgba(255,255,255,.18);border-radius:99px;color:#e8efe9;text-decoration:none;font-size:12.5px}
 .social a:active{transform:scale(.98)}
 .social svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.devsec{margin:28px auto 0;max-width:520px;text-align:center}
+.devsec h3{margin:0 0 12px;font-size:12.5px;letter-spacing:.4px;color:var(--gold);font-weight:700}
+.devcard{background:rgba(255,255,255,.045);border:1px solid rgba(201,164,92,.35);border-radius:16px;padding:24px 18px 20px;text-align:center}
+.devicon{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--gold);color:#0d2b22;font:700 17px/1 ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr}
+.devcard h4{margin:14px 0 8px;font-size:17px;color:#f0d9a6;font-weight:700}
+.devcard p{margin:0;font-size:13px;line-height:1.85;color:#d8cfbb}
+.devbtns{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.devbtn{flex:1 1 132px;min-height:42px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:var(--gold);color:#0d2b22;font-weight:700;font-size:13.5px;text-decoration:none;border:1px solid var(--gold);transition:transform .15s ease,opacity .15s ease}
+.devbtn.line{background:transparent;color:var(--gold-l)}
+.devbtn:active{transform:scale(.98)}
+.devbtn:focus-visible{outline:3px solid var(--gold-l);outline-offset:2px}
 .foot-dev{margin:14px 0 0;font-size:11.5px;color:#cbbf9f;display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;align-items:center}
 .foot-dev a{color:var(--gold-l);text-decoration:none;border-bottom:1px solid rgba(201,164,92,.4);padding-bottom:1px}
 .foot-dev a:hover{color:#fff}
@@ -1540,13 +1551,18 @@ section[id],.rr-section{scroll-margin-top:118px}
         <span>انستجرام</span>
       </a>
     </div>
-    <p class="foot-dev">
-      <span>للتواصل مع مصمم ومطوّر الموقع:</span>
-      <a href="https://www.instagram.com/X_jo_mohmed_X/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://wa.me/201149991917" target="_blank" rel="noopener">واتساب</a>
-    </p>
-
-    <p class="foot-sig"><span class="sig-by" dir="ltr">Designed &amp; Developed by</span><a class="sig-name" href="https://www.instagram.com/X_jo_mohmed_X/" target="_blank" rel="noopener" dir="ltr">@X_jo_mohmed_X</a></p>
+    <section class="devsec" aria-labelledby="devsec-title">
+      <h3 id="devsec-title">تصميم وتطوير المواقع</h3>
+      <div class="devcard">
+        <span class="devicon" aria-hidden="true">&lt;/&gt;</span>
+        <h4>تواصل مع مصمم الموقع</h4>
+        <p>هل تحتاج موقعًا إلكترونيًا لمشروعك؟ يسعدني استقبال استفساراتك</p>
+        <div class="devbtns">
+          <a class="devbtn" href="https://wa.me/201149991917" target="_blank" rel="noopener">واتساب</a>
+          <a class="devbtn line" href="https://www.instagram.com/X_jo_mohmed_X/" target="_blank" rel="noopener">إنستجرام</a>
+        </div>
+      </div>
+    </section>
   </div>
 </footer>
 
@@ -2056,4 +2072,4 @@ const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
 </script>
 <script src="reviews.js" defer></script>
 </body>
-              </html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       </html>
