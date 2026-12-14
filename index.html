@@ -11,18 +11,24 @@
 <meta property="og:title" content="Roro Hand made | هدايا مخصّصة بالاسم والصورة">
 <meta property="og:description" content="بوكسات جاهزة، محافظ وبراويز ومجات بحفر الاسم. الطلب والتفاصيل على واتساب.">
 <meta property="og:image" content="https://roro7andmade.github.io/img/40-hero.webp">
+<meta property="og:image:width" content="495">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="بوكيه ورد أبيض ووردي من Roro Hand made">
 <meta property="og:url" content="https://roro7andmade.github.io/">
 <meta property="og:site_name" content="Roro Hand made">
 <meta property="og:locale" content="ar_EG">
 <style>:root{
   --green:#0d2b22; --green2:#123a2d; --ink:#07150f;
-  --gold:#c9a45c; --gold-d:#a8823c; --gold-l:#e6cf9a;
+  --gold:#c9a45c; --gold-d:#8a6a2b; --gold-l:#e6cf9a;
   --cream:#f6efe1; --paper:#fffaf1; --card:#fff; --line:#e9dfcc; --muted:#6f6155;
   --sans:'Tajawal','Segoe UI',system-ui,sans-serif;
   --serif:'Amiri','Noto Naskh Arabic',serif;
   --r:16px; --shadow:0 2px 10px rgba(13,43,34,.06), 0 12px 30px -18px rgba(13,43,34,.28);
 }
 *{box-sizing:border-box}
+[hidden]{display:none!important}
+/* focus ring */
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
@@ -60,8 +66,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 #contact{scroll-margin-top:calc(var(--hdr,60px) + 14px)}
 @media (max-width:699px){
   .top-in{flex-wrap:wrap;height:auto;padding:8px 0 0}
-  .nav{order:3;width:100%;justify-content:center;gap:20px;margin:4px 0 0;padding:8px 0 9px;border-top:1px solid rgba(201,164,92,.22)}
-  .nav-link{font-size:12.5px}
+  .nav{order:3;width:100%;justify-content:center;gap:13px;margin:4px 0 0;padding:8px 0 9px;border-top:1px solid rgba(201,164,92,.22)}
+  .nav-link{font-size:12px;letter-spacing:0}
   .nav{position:relative;flex-wrap:wrap;row-gap:2px}
   .nav-dd{position:static;flex:0 0 100%;justify-content:center;padding-bottom:2px}
   .nav-dd-btn{font-size:12.5px}
@@ -130,6 +136,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tag.ready{background:var(--gold);color:#20180a}
 .card-body{padding:11px 12px 12px;display:flex;flex-direction:column;gap:7px;flex:1}
 .card h3{margin:0;font-size:14.5px;font-weight:700;line-height:1.4}
+.card .note{display:block;font-size:11.5px;line-height:1.7;color:#5d6660;margin:6px 0 0}
 .card .desc{margin:0;font-size:12px;line-height:1.65;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .contents{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:5px}
 .contents li{font-size:10.5px;color:#4c4238;background:var(--cream);border:1px solid var(--line);border-radius:7px;padding:3px 7px}
@@ -166,6 +173,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .social a{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border:1px solid rgba(255,255,255,.18);border-radius:99px;color:#e8efe9;text-decoration:none;font-size:12.5px}
 .social a:active{transform:scale(.98)}
 .social svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.foot-dev{margin:14px 0 0;font-size:11.5px;color:#cbbf9f;display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;align-items:center}
+.foot-dev a{color:var(--gold-l);text-decoration:none;border-bottom:1px solid rgba(201,164,92,.4);padding-bottom:1px}
+.foot-dev a:hover{color:#fff}
 .foot .foot-sig{margin:18px 0 0;display:flex;flex-direction:column;align-items:center;gap:5px}
 .foot .foot-sig .sig-by{color:#c8b184;font-size:11.5px;letter-spacing:.04em}
 .foot .foot-sig .sig-name{color:var(--gold-l);font-weight:700;font-size:14.5px;letter-spacing:.02em;text-decoration:none;border-bottom:1px solid rgba(212,175,110,.45);padding-bottom:2px;transition:color .18s ease,border-color .18s ease}
@@ -261,7 +271,55 @@ html{overflow-x:hidden;overflow-x:clip}
 .qty button{width:28px;height:28px;border:1px solid var(--line);background:#fff;border-radius:8px;font-size:15px;line-height:1;display:grid;place-items:center;color:var(--green)}
 .qty span{min-width:18px;text-align:center;font-size:13.5px;font-weight:700}
 .citem .rm{margin-inline-start:8px}
+
+/* ---------- كيف تطلب + عن المحل (من ملف المستخدم، 14 ديسمبر 2026) ---------- */
+.rr-section{--rr-green:#0d2b22;--rr-ink:#1b1b18;--rr-muted:#5d6660;--rr-line:#d9dfdb;--rr-bg:#f7f9f7;max-width:960px;margin:0 auto;padding:56px 20px;color:var(--rr-ink);line-height:1.8}
+.rr-section h2{margin:0 0 8px;font-size:clamp(1.5rem,4vw,2rem);color:var(--rr-green)}
+.rr-lead{margin:0 0 28px;color:var(--rr-muted);max-width:60ch}
+.rr-steps{list-style:none;margin:0;padding:0;counter-reset:step;display:grid;gap:14px}
+.rr-steps li{counter-increment:step;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px;background:var(--rr-bg);border:1px solid var(--rr-line);border-radius:10px}
+.rr-steps li::before{content:counter(step);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--rr-green);color:#fff;font-weight:700}
+.rr-steps strong{display:block;color:var(--rr-green)}
+.rr-steps span{color:var(--rr-muted)}
+.rr-facts{margin:24px 0 0;padding:16px 18px;border-inline-start:4px solid var(--rr-green);background:var(--rr-bg);border-radius:6px}
+.rr-facts p{margin:0 0 6px}
+.rr-facts p:last-child{margin:0}
+.rr-about{display:grid;gap:24px}
+@media (min-width:720px){.rr-about.has-photo{grid-template-columns:1fr 1fr;align-items:center}}
+.rr-about img{width:100%;height:auto;border-radius:10px;display:block}
+.rr-policy{margin-top:20px;font-size:.95rem;color:var(--rr-muted)}
+.rr-cta{display:inline-block;margin-top:24px;padding:12px 22px;background:var(--rr-green);color:#fff;border-radius:8px;text-decoration:none;font-weight:700}
+.rr-cta:focus-visible{outline:3px solid #7bc4a6;outline-offset:3px}
+
+/* ---------- آراء العملاء (بيتولد من مجلد img/reviews، ومخفي لو فاضي) ---------- */
+.reviews-grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:18px}
+@media (min-width:720px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media (min-width:1000px){.reviews-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.review{margin:0;background:#fff;border:1px solid #d9dfdb;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(13,43,34,.05)}
+.review img{width:100%;height:auto;display:block}
+
+/* عشان عناوين الأقسام متختبيش تحت الهيدر الثابت لما حد يضغط لينك جوّا الصفحة */
+section[id],.rr-section{scroll-margin-top:118px}
+
 </style>
+<script src="150-fonts.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Roro Hand made",
+  "description": "هدايا مخصّصة بالاسم والصورة: بوكسات جاهزة، محافظ بحفر الاسم، مجات، براويز، بوكيهات.",
+  "url": "https://roro7andmade.github.io/",
+  "image": "https://roro7andmade.github.io/img/40-hero.webp",
+  "telephone": "+201146235782",
+  "sameAs": ["https://www.instagram.com/roro_.handmade"],
+  "areaServed": "EG",
+  "knowsLanguage": "ar"
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ItemList","name":"منتجات Roro Hand made","itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Product","name":"بوكس رجالي كامل","image":"https://roro7andmade.github.io/img/box-men-full-1.webp","description":"بوكس هدية متكامل: محفظة جلد بحفر الاسم وصورة، برفان سوفاج بحفر الاسم، إسوارة في علبة، لوح خشب محفور، وبوكس…","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":2,"item":{"@type":"Product","name":"بوكس سوفاج — عطر وأفتر شيف","image":"https://roro7andmade.github.io/img/box-sauvage.webp","description":"علبة سوفاج من Dior فيها ٣ قطع: أفتر شيف سبراي، أفتر شيف سبراي سايز صغير، وبرفان سوفاج. بتتقدم كهدية زي ما هي.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":3,"item":{"@type":"Product","name":"بوكس LOVE","image":"https://roro7andmade.github.io/img/box-love.webp","description":"بوكس أسود مكتوب عليه LOVE بالذهبي، جواه ورد صناعي أحمر وساعة ستانلس.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":4,"item":{"@type":"Product","name":"طقم محفظة وشال مطبوع","image":"https://roro7andmade.github.io/img/box-wallet-sweater.webp","description":"محفظة جلد بحفر الاسم، مع شال أسود مطبوع عليه صورة واسم بخط عربي، متجهزين مع بعض كطقم هدية.","category":"أشمغة","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":5,"item":{"@type":"Product","name":"مصحف مبطن بتغليف هدية","image":"https://roro7andmade.github.io/img/box-quran.webp","description":"مصحف مبطن بقماش فيلور، متغلف بشريط وسبحة، ومتاح بأكثر من لون.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":6,"item":{"@type":"Product","name":"محفظة SAVFOX بحفر الاسم","image":"https://roro7andmade.github.io/img/wallet-savfox-1.webp","description":"محفظة SAVFOX بحفر اسم عربي على الوش، وجملة تختارها محفورة جوه.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":7,"item":{"@type":"Product","name":"مجات بأسماء وجُمل عربية","image":"https://roro7andmade.github.io/img/mug-arabic.webp","description":"مجات مطبوع عليها اسم أو جملة بخط عربي، وفي منها كالندر وتصميمات كرتونية.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":8,"item":{"@type":"Product","name":"مج آيس كوفي زجاج بالصورة","image":"https://roro7andmade.github.io/img/mug-iced.webp","description":"كوباية زجاج بغطاء خشب وشاليمو، مطبوع عليها رسمة كرتونية معمولة من صورة تختارها.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":9,"item":{"@type":"Product","name":"برفان سوفاج بحفر اسم عربي","image":"https://roro7andmade.github.io/img/perfume-sauvage.webp","description":"برفان سوفاج Eau de Parfum بحفر اسم عربي على الزجاجة.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":10,"item":{"@type":"Product","name":"حصالة التحدي","image":"https://roro7andmade.github.io/img/challenge-box.webp","description":"لوح خشب لتحدي الادخار: كل ما توفر مبلغ بتشطب رقمه لحد ما توصل للمبلغ المكتوب فوق. المبلغ اللي في الصورة…","category":"الديكور ورمضان","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":11,"item":{"@type":"Product","name":"تابلوة خشب بالصورة","image":"https://roro7andmade.github.io/img/photo-canvas.webp","description":"صورتك مطبوعة على تابلوة خشب بإطار، بحجم يناسب الحيطة أو المكتب.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":12,"item":{"@type":"Product","name":"شال بحفر اسم عربي","image":"https://roro7andmade.github.io/img/shawl-1.webp","description":"شال أسود مكتوب عليه اسم عربي بالخط الحر، بالاسم اللي تختاره.","category":"أشمغة","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":13,"item":{"@type":"Product","name":"نوت بوك لتجميع الذكريات","image":"https://roro7andmade.github.io/img/scrapbook-1.webp","description":"نوت بوك بيتجمع فيه ذكرياتك: صور مطبوعة، ستيكرز، ورق كرافت، أزهار مجففة، وكتابة بإيدك. بيتعمل بالطلب.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":14,"item":{"@type":"Product","name":"كارت رسالة مطبوع","image":"https://roro7andmade.github.io/img/card-message.webp","description":"كارت مطبوع برسالة أو دعاء تختاره، بيتحط جوه المحفظة أو مع الهدية.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":15,"item":{"@type":"Product","name":"طقم خواتم سوداء","image":"https://roro7andmade.github.io/img/men-rings-black.webp","description":"طقم خواتم بتصميم مطفي، شكل شبابي وسهل التنسيق.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":16,"item":{"@type":"Product","name":"محفظة بحفر اسم وصورة","image":"https://roro7andmade.github.io/img/wallet-b.webp","description":"محفظة جلد بحفر الاسم ومعاه صورة أو تاريخ على الوش.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":17,"item":{"@type":"Product","name":"بوكس ورد مجفف","image":"https://roro7andmade.github.io/img/box-dried.webp","description":"بوكس خشب فيه ورد مجفف والأسماء والتاريخ محفورين على الغطا.","category":"بوكيهات الورد","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":18,"item":{"@type":"Product","name":"عقد اسم أكريليك","image":"https://roro7andmade.github.io/img/acc-necklace.webp","description":"عقد أكريليك بحفر الاسم بخط عربي، خفيف على الرقبة.","category":"السلاسل والميداليات","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":19,"item":{"@type":"Product","name":"ديكور رمضان ذهبي","image":"https://roro7andmade.github.io/img/deco-ramadan-gold.webp","description":"هلال ومسجد بحفر ذهبي على ستاند.","category":"الديكور ورمضان","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":20,"item":{"@type":"Product","name":"محفظة بحفر اسم عربي","image":"https://roro7andmade.github.io/img/wallet-c.webp","description":"اسم عربي بخط أنيق محفور على المحفظة، أسود أو بني.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":21,"item":{"@type":"Product","name":"قوس رمضان أكريليك","image":"https://roro7andmade.github.io/img/deco-ramadan-arch.webp","description":"قوس أكريليك ذهبي بحفر المسجد، للطربيزة أو الرف.","category":"الديكور ورمضان","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":22,"item":{"@type":"Product","name":"ترمس بحفر ليزر","image":"https://roro7andmade.github.io/img/mug-tumbler.webp","description":"ترمس ستانلس بحفر الاسم أو الرسمة، بيحفظ السخونة طول اليوم.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":23,"item":{"@type":"Product","name":"محفظة وقلم بحفر الاسم","image":"https://roro7andmade.github.io/img/wallet-pen.webp","description":"محفظة جلد وقلم بحفر الاسم، طقم هدية رجالي.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":24,"item":{"@type":"Product","name":"كوبيات زجاج كابلز","image":"https://roro7andmade.github.io/img/mug-glasses.webp","description":"كوبين زجاج بحفر الأسماء أو رسالة صغيرة.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":25,"item":{"@type":"Product","name":"ترمس طويل","image":"https://roro7andmade.github.io/img/mug-tall.webp","description":"ترمس طويل بحفر اسم بخط كبير، شكله فخم على المكتب.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":26,"item":{"@type":"Product","name":"لوحات اقتباسات","image":"https://roro7andmade.github.io/img/print-quotes.webp","description":"براويز فيها اقتباس بخط عربي أو صورة، تتعلّق زي ما هي.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":27,"item":{"@type":"Product","name":"براويز ذهبية بصور","image":"https://roro7andmade.github.io/img/print-gold-frames.webp","description":"ثلاث براويز بإطار ذهبي بصورك، تتنسق على الحيطة كوحدة.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":28,"item":{"@type":"Product","name":"لوحات فنية للحيطة","image":"https://roro7andmade.github.io/img/print-wall-art.webp","description":"لوحات مطبوعة بإطار، تختار الصورة أو الرسمة.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":29,"item":{"@type":"Product","name":"عجلة صور خشب","image":"https://roro7andmade.github.io/img/print-wheel.webp","description":"عجلة خشب بتلف فيها كذا صورة مع ورد مجفف.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":30,"item":{"@type":"Product","name":"هلال رمضان كريم","image":"https://roro7andmade.github.io/img/deco-crescent.webp","description":"هلال أكريليك بحفر «رمضان كريم» على ستاند خشب.","category":"الديكور ورمضان","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":31,"item":{"@type":"Product","name":"لوحة رمضان كريم","image":"https://roro7andmade.github.io/img/deco-ramadan-wood.webp","description":"لوحة خشب بتصميم مسجد وهلال ونجمة.","category":"الديكور ورمضان","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":32,"item":{"@type":"Product","name":"محفظة بحفر بورتريه","image":"https://roro7andmade.github.io/img/wallet-d.webp","description":"صورة شخصية محفورة على المحفظة بخطوط دقيقة.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":33,"item":{"@type":"Product","name":"طقم محافظ بأسماء عربية","image":"https://roro7andmade.github.io/img/wallet-set2.webp","description":"أكثر من محفظة بأسماء مختلفة، كل واحدة بحفر خط أنيق.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":34,"item":{"@type":"Product","name":"بوكس محفظة وساعة وعطر","image":"https://roro7andmade.github.io/img/box-a.webp","description":"محفظة بحفر الاسم وساعة وعطر ووردة، مرتبين في بوكس جاهز للإهداء.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":35,"item":{"@type":"Product","name":"بوكس صور وبراويز","image":"https://roro7andmade.github.io/img/box-e.webp","description":"بوكس خشب فيه براويز وصور وورد مجفف، كل حاجة متنسقة جوه.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":36,"item":{"@type":"Product","name":"بوكس ساعة وصور","image":"https://roro7andmade.github.io/img/box-f.webp","description":"ساعة وبراويز صور في بوكس واحد، للذكرى اللي عايز تحتفل بيها.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":37,"item":{"@type":"Product","name":"بوكس محفظة ومج وعطر","image":"https://roro7andmade.github.io/img/box-c.webp","description":"محفظة بحفر الاسم ومج وعطر في بوكس واحد. هدية عملية بتتفضل مفتوحة.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":38,"item":{"@type":"Product","name":"بوكس محفظة وحزام وساعة","image":"https://roro7andmade.github.io/img/box-b.webp","description":"طقم رجالي كامل: محفظة وحزام وساعة، كلهم بحفر الاسم.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":39,"item":{"@type":"Product","name":"بوكس محفظة وساعة","image":"https://roro7andmade.github.io/img/box-d.webp","description":"محفظة بحفر الاسم وساعة وعطر في بوكس هدية مرتب.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":40,"item":{"@type":"Product","name":"بنس بحفر اسم","image":"https://roro7andmade.github.io/img/men-pens.webp","description":"بنس معدني بحفر اسم بخط عربي واضح.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":41,"item":{"@type":"Product","name":"هلال بحفر أسماء","image":"https://roro7andmade.github.io/img/deco-crescent-names.webp","description":"هلال خشب بحفر الأسماء وشمع صغيرة على ستاند.","category":"الديكور ورمضان","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":42,"item":{"@type":"Product","name":"ميدالية بحفر الاسم","image":"https://roro7andmade.github.io/img/acc-keychain-rose.webp","description":"اسم محفور على ميدالية، تتحط على المفتاح أو الشنطة.","category":"السلاسل والميداليات","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":43,"item":{"@type":"Product","name":"خواتم بحفر الأسماء","image":"https://roro7andmade.github.io/img/men-rings-engraved.webp","description":"خاتم أو دبل بحفر الأسماء والتاريخ من جوه.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":44,"item":{"@type":"Product","name":"دبل فضة","image":"https://roro7andmade.github.io/img/men-rings-silver.webp","description":"دبل فضة بتصميم ناعم، للخطوبة أو الذكرى السنوية.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":45,"item":{"@type":"Product","name":"كولاج صور مطبوعة","image":"https://roro7andmade.github.io/img/print-canvas.webp","description":"صورك مطبوعة ومترتبة على الحيطة كوحدة واحدة.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":46,"item":{"@type":"Product","name":"ميداليات صور","image":"https://roro7andmade.github.io/img/acc-keychain-photos.webp","description":"ميداليات فيها صور صغيرة، تختار الصور والعدد للتوزيع في المناسبات.","category":"السلاسل والميداليات","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":47,"item":{"@type":"Product","name":"ولاعة بحفر اسم","image":"https://roro7andmade.github.io/img/men-lighter.webp","description":"ولاعة بحفر الاسم وإطار ذهبي.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":48,"item":{"@type":"Product","name":"إسوارة رجالي","image":"https://roro7andmade.github.io/img/men-bracelet.webp","description":"إسوارة ستانلس بحفر أو طباعة صورة، بتتلبس كل يوم.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":49,"item":{"@type":"Product","name":"ولاعة بحفر كبير","image":"https://roro7andmade.github.io/img/men-lighter-big.webp","description":"ولاعة بحفر اسم بخط كبير وتفاصيل ذهبية.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":50,"item":{"@type":"Product","name":"محافظ مع صور","image":"https://roro7andmade.github.io/img/wallet-f.webp","description":"محفظة بحفر الاسم وصورة الشخص على الوش التاني.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":51,"item":{"@type":"Product","name":"بوكس ترمس ومج","image":"https://roro7andmade.github.io/img/box-h.webp","description":"ترمس ومج مطبوعين باسم أو صورة، في بوكس هدية.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":52,"item":{"@type":"Product","name":"تغليف هدايا","image":"https://roro7andmade.github.io/img/print-wrapped.webp","description":"تغليف بشريط وكرت، بيكمّل الهدية ويوصلها جاهزة.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":53,"item":{"@type":"Product","name":"بوكس محفظة وساعة وترمس","image":"https://roro7andmade.github.io/img/box-g.webp","description":"محفظة وساعة وترمس بحفر الاسم، في بوكس هدية.","category":"بوكسات الهدايا","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":54,"item":{"@type":"Product","name":"طقم ترمس","image":"https://roro7andmade.github.io/img/mug-set.webp","description":"طقم ترمس بحفر الاسم، مناسب للفريق أو الهدايا الجماعية.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":55,"item":{"@type":"Product","name":"حزام جلد بحفر الاسم","image":"https://roro7andmade.github.io/img/men-belt.webp","description":"حزام جلد بحفر الاسم، ومقاسه بيتظبط حسب الطلب.","category":"الهدايا الرجالي","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":56,"item":{"@type":"Product","name":"ميدالية اسم وردي","image":"https://roro7andmade.github.io/img/acc-keychain-pink.webp","description":"ميدالية أكريليك وردي بحفر الاسم، هدية صغيرة مع أي حاجة.","category":"السلاسل والميداليات","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":57,"item":{"@type":"Product","name":"محافظ بألوان مختلفة","image":"https://roro7andmade.github.io/img/wallet-e.webp","description":"نفس الحفر بدرجات جلد مختلفة، تختار اللون اللي يناسبه.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":58,"item":{"@type":"Product","name":"مجات كابلز","image":"https://roro7andmade.github.io/img/mug-couple.webp","description":"مجين بحفر الأسماء بشكل كارتوني لطيف، بيكملوا بعض.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":59,"item":{"@type":"Product","name":"مراية سحرية","image":"https://roro7andmade.github.io/img/deco-mirror.webp","description":"مراية بتعرض صورة أو رسالة لما النور ييجي عليها. تحفة على التسريحة.","category":"الديكور ورمضان","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":60,"item":{"@type":"Product","name":"محفظة جلد بحفر اسم ورسمة","image":"https://roro7andmade.github.io/img/wallet-a.webp","description":"محفظة جلد بحفر الاسم مع رسمة كرتونية على الغطا. الحفر ثابت مش بيتشال.","category":"المحافظ","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":61,"item":{"@type":"Product","name":"بوكيه ورد طبيعي","image":"https://roro7andmade.github.io/img/bouquet-natural.webp","description":"ورد طبيعي متنسّق بإيد ومتغلّف بشكل أنيق، بيوصل طازة.","category":"بوكيهات الورد","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":62,"item":{"@type":"Product","name":"بوكيه ورد ستان","image":"https://roro7andmade.github.io/img/bouquet-satin-red.webp","description":"ورد ستان أحمر بتغليف أسود وشريط، بيفضل شكله زي أول يوم.","category":"بوكيهات الورد","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":63,"item":{"@type":"Product","name":"نوتة الذكريات","image":"https://roro7andmade.github.io/img/print-notebook.webp","description":"نوتة سلك بغلاف مطبوع حسب الطلب، تختار الرسمة والاسم.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":64,"item":{"@type":"Product","name":"مجات رأس السنة","image":"https://roro7andmade.github.io/img/mug-xmas.webp","description":"مجات برسومات رأس السنة والأسماء، للموسم والتوزيع.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":65,"item":{"@type":"Product","name":"برواز صور خشبي","image":"https://roro7andmade.github.io/img/print-frame-photo.webp","description":"برواز بحجم مناسب لصورة واحدة كبيرة، خشب أو أسود.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":66,"item":{"@type":"Product","name":"سلسلة بحفر اسم وصورة","image":"https://roro7andmade.github.io/img/acc-necklace-photo.webp","description":"ميدالية دائرية بحفر الاسم على وش وصورة على الوش التاني.","category":"السلاسل والميداليات","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":67,"item":{"@type":"Product","name":"مج سحري حراري","image":"https://roro7andmade.github.io/img/mug-magic.webp","description":"مج غامق، وبمجرد ما تحط فيه سخن الصورة أو الاسم بيظهر.","category":"المجات والأكواب","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":68,"item":{"@type":"Product","name":"برواز محفور بجملة","image":"https://roro7andmade.github.io/img/print-frame-engraved.webp","description":"برواز خشب محفور بالليزر بجملة تختارها ومعاها الصورة.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":69,"item":{"@type":"Product","name":"بوكيه ورد أبيض ووردي","image":"https://roro7andmade.github.io/img/bouquet-71.webp","description":"ورد أبيض ووردي بلون هادي، متغلّف ومتنسّق كهدية.","category":"بوكيهات الورد","brand":{"@type":"Brand","name":"Roro Hand made"}}},{"@type":"ListItem","position":70,"item":{"@type":"Product","name":"برواز كولاج 30×40","image":"https://roro7andmade.github.io/img/print-collage-frame.webp","description":"كل صورك في برواز واحد 30×40، ومعاهم جملة محفورة تحت.","category":"البراويز والصور","brand":{"@type":"Brand","name":"Roro Hand made"}}}]}
+</script>
 </head>
 <body>
 <a class="skip" href="#catalog">تخطَّ للأقسام</a>
@@ -275,22 +333,9 @@ html{overflow-x:hidden;overflow-x:clip}
     <nav class="nav" id="nav" aria-label="روابط الموقع">
       <a class="nav-link" href="#catalog">الأعمال</a>
       <a class="nav-link" href="#contact">تواصل معنا</a>
-      <div class="nav-dd">
-        <button class="nav-link nav-dd-btn" id="devBtn" type="button" aria-expanded="false" aria-controls="devMenu">للتواصل مع مصمم ومطوّر الموقع
-          <svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-        <div class="dev-menu" id="devMenu">
-          <a href="https://www.instagram.com/X_jo_mohmed_X/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.9v.01"/></svg>
-            <span><b>Instagram</b><i dir="ltr">@X_jo_mohmed_X</i></span>
-          </a>
-          <a href="https://wa.me/201149991917" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg>
-            <span><b>WhatsApp</b><i dir="ltr">201149991917</i></span>
-          </a>
-        </div>
-      </div>
-    </nav>
+      <a class="nav-link" href="#reviews">آراء العملاء</a>
+      <a class="nav-link" href="#how-to-order">كيف تطلب</a>
+      </nav>
     <div class="top-act">
       <button class="icon-btn" id="searchBtn" aria-label="بحث" aria-expanded="false">
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
@@ -342,12 +387,1056 @@ html{overflow-x:hidden;overflow-x:clip}
       <div class="chips-wrap" id="chipsWrap">
         <nav class="chips" id="chips" aria-label="أقسام المنتجات"></nav>
       </div>
-      <div class="grid" id="grid"></div>
+      <!-- STATIC-CARDS: كروت المنتجات مكتوبة HTML ثابت؛ الجافاسكريبت بيضيف السلة والفلتر -->
+      <div class="grid" id="grid">
+        <article class="card" data-id="box-men-full" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس رجالي كامل">
+            <img class="in" src="img/box-men-full-1.webp" alt="بوكس رجالي كامل فيه محفظة وبرفان وساعة وإسوارة" width="960" height="1280" loading="eager" fetchpriority="high" decoding="async">
+            <span class="tag ready">جاهز</span>
+          </button>
+          <div class="card-body">
+            <h3>بوكس رجالي كامل</h3>
+            <p class="desc">بوكس هدية متكامل: محفظة جلد بحفر الاسم وصورة، برفان سوفاج بحفر الاسم، إسوارة في علبة، لوح خشب محفور، وبوكس LOVE بالساعة والورد.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%B1%D8%AC%D8%A7%D9%84%D9%8A%20%D9%83%D8%A7%D9%85%D9%84" target="_blank" rel="noopener" aria-label="اطلب بوكس رجالي كامل على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-sauvage" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس سوفاج — عطر وأفتر شيف">
+            <img class="in" src="img/box-sauvage.webp" alt="طقم سوفاج من Dior في علبته الأصلية" width="900" height="873" loading="lazy" decoding="async">
+            <span class="tag ready">جاهز</span>
+          </button>
+          <div class="card-body">
+            <h3>بوكس سوفاج — عطر وأفتر شيف</h3>
+            <p class="desc">علبة سوفاج من Dior فيها ٣ قطع: أفتر شيف سبراي، أفتر شيف سبراي سايز صغير، وبرفان سوفاج. بتتقدم كهدية زي ما هي.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%B3%D9%88%D9%81%D8%A7%D8%AC%20%E2%80%94%20%D8%B9%D8%B7%D8%B1%20%D9%88%D8%A3%D9%81%D8%AA%D8%B1%20%D8%B4%D9%8A%D9%81" target="_blank" rel="noopener" aria-label="اطلب بوكس سوفاج — عطر وأفتر شيف على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-love" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس LOVE">
+            <img class="in" src="img/box-love.webp" alt="بوكس LOVE أسود فيه ورد أحمر وساعة" width="758" height="980" loading="lazy" decoding="async">
+            <span class="tag ready">جاهز</span>
+          </button>
+          <div class="card-body">
+            <h3>بوكس LOVE</h3>
+            <p class="desc">بوكس أسود مكتوب عليه LOVE بالذهبي، جواه ورد صناعي أحمر وساعة ستانلس.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20LOVE" target="_blank" rel="noopener" aria-label="اطلب بوكس LOVE على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-wallet-sweater" data-cat="shawls">
+          <button class="card-media" type="button" aria-label="تفاصيل طقم محفظة وشال مطبوع">
+            <img class="in" src="img/box-wallet-sweater.webp" alt="محفظة جلد وبلوفر مطبوع بالصورة" width="900" height="1040" loading="lazy" decoding="async">
+            <span class="tag ready">جاهز</span>
+          </button>
+          <div class="card-body">
+            <h3>طقم محفظة وشال مطبوع</h3>
+            <p class="desc">محفظة جلد بحفر الاسم، مع شال أسود مطبوع عليه صورة واسم بخط عربي، متجهزين مع بعض كطقم هدية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B7%D9%82%D9%85%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D9%88%D8%B4%D8%A7%D9%84%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9" target="_blank" rel="noopener" aria-label="اطلب طقم محفظة وشال مطبوع على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-quran" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل مصحف مبطن بتغليف هدية">
+            <img class="in" src="img/box-quran.webp" alt="مصاحف مبطنة بألوان مختلفة مع سجادة وسبحة" width="675" height="900" loading="lazy" decoding="async">
+            <span class="tag ready">جاهز</span>
+          </button>
+          <div class="card-body">
+            <h3>مصحف مبطن بتغليف هدية</h3>
+            <p class="desc">مصحف مبطن بقماش فيلور، متغلف بشريط وسبحة، ومتاح بأكثر من لون.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%B5%D8%AD%D9%81%20%D9%85%D8%A8%D8%B7%D9%86%20%D8%A8%D8%AA%D8%BA%D9%84%D9%8A%D9%81%20%D9%87%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener" aria-label="اطلب مصحف مبطن بتغليف هدية على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-savfox" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محفظة SAVFOX بحفر الاسم">
+            <img class="in" src="img/wallet-savfox-1.webp" alt="محفظة SAVFOX جلد بحفر اسم عربي" width="530" height="585" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>محفظة SAVFOX بحفر الاسم</h3>
+            <p class="desc">محفظة SAVFOX بحفر اسم عربي على الوش، وجملة تختارها محفورة جوه.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20SAVFOX%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D9%84%D8%A7%D8%B3%D9%85" target="_blank" rel="noopener" aria-label="اطلب محفظة SAVFOX بحفر الاسم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-arabic" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل مجات بأسماء وجُمل عربية">
+            <img class="in" src="img/mug-arabic.webp" alt="مجات مطبوع عليها أسماء بخط عربي" width="736" height="736" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>مجات بأسماء وجُمل عربية</h3>
+            <p class="desc">مجات مطبوع عليها اسم أو جملة بخط عربي، وفي منها كالندر وتصميمات كرتونية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AC%D8%A7%D8%AA%20%D8%A8%D8%A3%D8%B3%D9%85%D8%A7%D8%A1%20%D9%88%D8%AC%D9%8F%D9%85%D9%84%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener" aria-label="اطلب مجات بأسماء وجُمل عربية على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-iced" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل مج آيس كوفي زجاج بالصورة">
+            <img class="in" src="img/mug-iced.webp" alt="كوباية زجاج بغطاء خشب مطبوع عليها رسمة كابلز" width="683" height="1238" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>مج آيس كوفي زجاج بالصورة</h3>
+            <p class="desc">كوباية زجاج بغطاء خشب وشاليمو، مطبوع عليها رسمة كرتونية معمولة من صورة تختارها.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AC%20%D8%A2%D9%8A%D8%B3%20%D9%83%D9%88%D9%81%D9%8A%20%D8%B2%D8%AC%D8%A7%D8%AC%20%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener" aria-label="اطلب مج آيس كوفي زجاج بالصورة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="perfume-sauvage" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل برفان سوفاج بحفر اسم عربي">
+            <img class="in" src="img/perfume-sauvage.webp" alt="برفان سوفاج بحفر اسم عربي على الزجاجة" width="442" height="740" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>برفان سوفاج بحفر اسم عربي</h3>
+            <p class="desc">برفان سوفاج Eau de Parfum بحفر اسم عربي على الزجاجة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D9%81%D8%A7%D9%86%20%D8%B3%D9%88%D9%81%D8%A7%D8%AC%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85%20%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener" aria-label="اطلب برفان سوفاج بحفر اسم عربي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="challenge-box" data-cat="decor">
+          <button class="card-media" type="button" aria-label="تفاصيل حصالة التحدي">
+            <img class="in" src="img/challenge-box.webp" alt="لوح خشب لتحدي الادخار عليه أرقام ومبلغ مستهدف" width="470" height="658" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>حصالة التحدي</h3>
+            <p class="desc">لوح خشب لتحدي الادخار: كل ما توفر مبلغ بتشطب رقمه لحد ما توصل للمبلغ المكتوب فوق. المبلغ اللي في الصورة مثال، وبيتطبع اللي تختاره.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AD%D8%B5%D8%A7%D9%84%D8%A9%20%D8%A7%D9%84%D8%AA%D8%AD%D8%AF%D9%8A" target="_blank" rel="noopener" aria-label="اطلب حصالة التحدي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="photo-canvas" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل تابلوة خشب بالصورة">
+            <img class="in" src="img/photo-canvas.webp" alt="تابلوة خشب مطبوع عليه صورة" width="473" height="645" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>تابلوة خشب بالصورة</h3>
+            <p class="desc">صورتك مطبوعة على تابلوة خشب بإطار، بحجم يناسب الحيطة أو المكتب.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%A7%D8%A8%D9%84%D9%88%D8%A9%20%D8%AE%D8%B4%D8%A8%20%D8%A8%D8%A7%D9%84%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener" aria-label="اطلب تابلوة خشب بالصورة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="shawl-1" data-cat="shawls">
+          <button class="card-media" type="button" aria-label="تفاصيل شال بحفر اسم عربي">
+            <img class="in" src="img/shawl-1.webp" alt="شال أسود مكتوب عليه اسم عربي بخط أبيض" width="900" height="883" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>شال بحفر اسم عربي</h3>
+            <p class="desc">شال أسود مكتوب عليه اسم عربي بالخط الحر، بالاسم اللي تختاره.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B4%D8%A7%D9%84%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85%20%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener" aria-label="اطلب شال بحفر اسم عربي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="scrapbook-1" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل نوت بوك لتجميع الذكريات">
+            <img class="in" src="img/scrapbook-1.webp" alt="نوت بوك أسود مجمّع فيه صور وستيكرز وأزهار مجففة" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="tag">جديد</span>
+          </button>
+          <div class="card-body">
+            <h3>نوت بوك لتجميع الذكريات</h3>
+            <p class="desc">نوت بوك بيتجمع فيه ذكرياتك: صور مطبوعة، ستيكرز، ورق كرافت، أزهار مجففة، وكتابة بإيدك. بيتعمل بالطلب.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%86%D9%88%D8%AA%20%D8%A8%D9%88%D9%83%20%D9%84%D8%AA%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA" target="_blank" rel="noopener" aria-label="اطلب نوت بوك لتجميع الذكريات على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="card-message" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل كارت رسالة مطبوع">
+            <img class="in" src="img/card-message.webp" alt="كارت مطبوع برسالة" width="300" height="232" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>كارت رسالة مطبوع</h3>
+            <p class="desc">كارت مطبوع برسالة أو دعاء تختاره، بيتحط جوه المحفظة أو مع الهدية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%83%D8%A7%D8%B1%D8%AA%20%D8%B1%D8%B3%D8%A7%D9%84%D8%A9%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9" target="_blank" rel="noopener" aria-label="اطلب كارت رسالة مطبوع على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-rings-black" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل طقم خواتم سوداء">
+            <img class="in" src="img/men-rings-black.webp" alt="طقم خواتم سوداء" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>طقم خواتم سوداء</h3>
+            <p class="desc">طقم خواتم بتصميم مطفي، شكل شبابي وسهل التنسيق.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B7%D9%82%D9%85%20%D8%AE%D9%88%D8%A7%D8%AA%D9%85%20%D8%B3%D9%88%D8%AF%D8%A7%D8%A1" target="_blank" rel="noopener" aria-label="اطلب طقم خواتم سوداء على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-b" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محفظة بحفر اسم وصورة">
+            <img class="in" src="img/wallet-b.webp" alt="محفظة جلد بحفر اسم وصورة" width="278" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>محفظة بحفر اسم وصورة</h3>
+            <p class="desc">محفظة جلد بحفر الاسم ومعاه صورة أو تاريخ على الوش.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener" aria-label="اطلب محفظة بحفر اسم وصورة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-dried" data-cat="bouquets">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس ورد مجفف">
+            <img class="in" src="img/box-dried.webp" alt="بوكس خشب بالورد المجفف والأسماء" width="300" height="162" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس ورد مجفف</h3>
+            <p class="desc">بوكس خشب فيه ورد مجفف والأسماء والتاريخ محفورين على الغطا.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%88%D8%B1%D8%AF%20%D9%85%D8%AC%D9%81%D9%81" target="_blank" rel="noopener" aria-label="اطلب بوكس ورد مجفف على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="acc-necklace" data-cat="chains">
+          <button class="card-media" type="button" aria-label="تفاصيل عقد اسم أكريليك">
+            <img class="in" src="img/acc-necklace.webp" alt="عقد أكريليك بحفر اسم" width="300" height="266" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>عقد اسم أكريليك</h3>
+            <p class="desc">عقد أكريليك بحفر الاسم بخط عربي، خفيف على الرقبة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B9%D9%82%D8%AF%20%D8%A7%D8%B3%D9%85%20%D8%A3%D9%83%D8%B1%D9%8A%D9%84%D9%8A%D9%83" target="_blank" rel="noopener" aria-label="اطلب عقد اسم أكريليك على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="deco-ramadan-gold" data-cat="decor">
+          <button class="card-media" type="button" aria-label="تفاصيل ديكور رمضان ذهبي">
+            <img class="in" src="img/deco-ramadan-gold.webp" alt="ديكور رمضان ذهبي" width="300" height="282" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ديكور رمضان ذهبي</h3>
+            <p class="desc">هلال ومسجد بحفر ذهبي على ستاند.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AF%D9%8A%D9%83%D9%88%D8%B1%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%B0%D9%87%D8%A8%D9%8A" target="_blank" rel="noopener" aria-label="اطلب ديكور رمضان ذهبي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-c" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محفظة بحفر اسم عربي">
+            <img class="in" src="img/wallet-c.webp" alt="محافظ جلد بحفر أسماء عربية" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>محفظة بحفر اسم عربي</h3>
+            <p class="desc">اسم عربي بخط أنيق محفور على المحفظة، أسود أو بني.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85%20%D8%B9%D8%B1%D8%A8%D9%8A" target="_blank" rel="noopener" aria-label="اطلب محفظة بحفر اسم عربي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="deco-ramadan-arch" data-cat="decor">
+          <button class="card-media" type="button" aria-label="تفاصيل قوس رمضان أكريليك">
+            <img class="in" src="img/deco-ramadan-arch.webp" alt="قوس أكريليك ذهبي بحفر مسجد" width="256" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>قوس رمضان أكريليك</h3>
+            <p class="desc">قوس أكريليك ذهبي بحفر المسجد، للطربيزة أو الرف.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%82%D9%88%D8%B3%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%A3%D9%83%D8%B1%D9%8A%D9%84%D9%8A%D9%83" target="_blank" rel="noopener" aria-label="اطلب قوس رمضان أكريليك على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-tumbler" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل ترمس بحفر ليزر">
+            <img class="in" src="img/mug-tumbler.webp" alt="ترمس بحفر ليزر" width="300" height="229" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ترمس بحفر ليزر</h3>
+            <p class="desc">ترمس ستانلس بحفر الاسم أو الرسمة، بيحفظ السخونة طول اليوم.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%B1%D9%85%D8%B3%20%D8%A8%D8%AD%D9%81%D8%B1%20%D9%84%D9%8A%D8%B2%D8%B1" target="_blank" rel="noopener" aria-label="اطلب ترمس بحفر ليزر على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-pen" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محفظة وقلم بحفر الاسم">
+            <img class="in" src="img/wallet-pen.webp" alt="محفظة وقلم بحفر الاسم" width="300" height="228" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>محفظة وقلم بحفر الاسم</h3>
+            <p class="desc">محفظة جلد وقلم بحفر الاسم، طقم هدية رجالي.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D9%88%D9%82%D9%84%D9%85%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D9%84%D8%A7%D8%B3%D9%85" target="_blank" rel="noopener" aria-label="اطلب محفظة وقلم بحفر الاسم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-glasses" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل كوبيات زجاج كابلز">
+            <img class="in" src="img/mug-glasses.webp" alt="كوبين زجاج بحفر الأسماء" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>كوبيات زجاج كابلز</h3>
+            <p class="desc">كوبين زجاج بحفر الأسماء أو رسالة صغيرة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%83%D9%88%D8%A8%D9%8A%D8%A7%D8%AA%20%D8%B2%D8%AC%D8%A7%D8%AC%20%D9%83%D8%A7%D8%A8%D9%84%D8%B2" target="_blank" rel="noopener" aria-label="اطلب كوبيات زجاج كابلز على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-tall" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل ترمس طويل">
+            <img class="in" src="img/mug-tall.webp" alt="ترمس طويل بحفر اسم" width="255" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ترمس طويل</h3>
+            <p class="desc">ترمس طويل بحفر اسم بخط كبير، شكله فخم على المكتب.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%B1%D9%85%D8%B3%20%D8%B7%D9%88%D9%8A%D9%84" target="_blank" rel="noopener" aria-label="اطلب ترمس طويل على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-quotes" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل لوحات اقتباسات">
+            <img class="in" src="img/print-quotes.webp" alt="لوحات براويز باقتباسات" width="169" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>لوحات اقتباسات</h3>
+            <p class="desc">براويز فيها اقتباس بخط عربي أو صورة، تتعلّق زي ما هي.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D8%A7%D9%82%D8%AA%D8%A8%D8%A7%D8%B3%D8%A7%D8%AA" target="_blank" rel="noopener" aria-label="اطلب لوحات اقتباسات على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-gold-frames" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل براويز ذهبية بصور">
+            <img class="in" src="img/print-gold-frames.webp" alt="براويز ذهبية بصور" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>براويز ذهبية بصور</h3>
+            <p class="desc">ثلاث براويز بإطار ذهبي بصورك، تتنسق على الحيطة كوحدة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D8%A7%D9%88%D9%8A%D8%B2%20%D8%B0%D9%87%D8%A8%D9%8A%D8%A9%20%D8%A8%D8%B5%D9%88%D8%B1" target="_blank" rel="noopener" aria-label="اطلب براويز ذهبية بصور على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-wall-art" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل لوحات فنية للحيطة">
+            <img class="in" src="img/print-wall-art.webp" alt="لوحات فنية بإطار" width="300" height="239" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>لوحات فنية للحيطة</h3>
+            <p class="desc">لوحات مطبوعة بإطار، تختار الصورة أو الرسمة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%84%D9%88%D8%AD%D8%A7%D8%AA%20%D9%81%D9%86%D9%8A%D8%A9%20%D9%84%D9%84%D8%AD%D9%8A%D8%B7%D8%A9" target="_blank" rel="noopener" aria-label="اطلب لوحات فنية للحيطة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-wheel" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل عجلة صور خشب">
+            <img class="in" src="img/print-wheel.webp" alt="عجلة صور خشب بالورد المجفف" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>عجلة صور خشب</h3>
+            <p class="desc">عجلة خشب بتلف فيها كذا صورة مع ورد مجفف.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B9%D8%AC%D9%84%D8%A9%20%D8%B5%D9%88%D8%B1%20%D8%AE%D8%B4%D8%A8" target="_blank" rel="noopener" aria-label="اطلب عجلة صور خشب على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="deco-crescent" data-cat="decor">
+          <button class="card-media" type="button" aria-label="تفاصيل هلال رمضان كريم">
+            <img class="in" src="img/deco-crescent.webp" alt="هلال أكريليك رمضان كريم" width="300" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>هلال رمضان كريم</h3>
+            <p class="desc">هلال أكريليك بحفر «رمضان كريم» على ستاند خشب.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%87%D9%84%D8%A7%D9%84%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D9%83%D8%B1%D9%8A%D9%85" target="_blank" rel="noopener" aria-label="اطلب هلال رمضان كريم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="deco-ramadan-wood" data-cat="decor">
+          <button class="card-media" type="button" aria-label="تفاصيل لوحة رمضان كريم">
+            <img class="in" src="img/deco-ramadan-wood.webp" alt="لوحة خشب رمضان كريم" width="300" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>لوحة رمضان كريم</h3>
+            <p class="desc">لوحة خشب بتصميم مسجد وهلال ونجمة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%84%D9%88%D8%AD%D8%A9%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D9%83%D8%B1%D9%8A%D9%85" target="_blank" rel="noopener" aria-label="اطلب لوحة رمضان كريم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-d" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محفظة بحفر بورتريه">
+            <img class="in" src="img/wallet-d.webp" alt="محفظة بحفر بورتريه" width="223" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>محفظة بحفر بورتريه</h3>
+            <p class="desc">صورة شخصية محفورة على المحفظة بخطوط دقيقة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A8%D9%88%D8%B1%D8%AA%D8%B1%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب محفظة بحفر بورتريه على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-set2" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل طقم محافظ بأسماء عربية">
+            <img class="in" src="img/wallet-set2.webp" alt="طقم محافظ بحفر أسماء عربية" width="300" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>طقم محافظ بأسماء عربية</h3>
+            <p class="desc">أكثر من محفظة بأسماء مختلفة، كل واحدة بحفر خط أنيق.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B7%D9%82%D9%85%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%20%D8%A8%D8%A3%D8%B3%D9%85%D8%A7%D8%A1%20%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener" aria-label="اطلب طقم محافظ بأسماء عربية على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-a" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس محفظة وساعة وعطر">
+            <img class="in" src="img/box-a.webp" alt="بوكس هدايا فيه محفظة وساعة وعطر" width="300" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس محفظة وساعة وعطر</h3>
+            <p class="desc">محفظة بحفر الاسم وساعة وعطر ووردة، مرتبين في بوكس جاهز للإهداء.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D9%88%D8%B3%D8%A7%D8%B9%D8%A9%20%D9%88%D8%B9%D8%B7%D8%B1" target="_blank" rel="noopener" aria-label="اطلب بوكس محفظة وساعة وعطر على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-e" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس صور وبراويز">
+            <img class="in" src="img/box-e.webp" alt="بوكس هدايا فيه براويز وصور" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس صور وبراويز</h3>
+            <p class="desc">بوكس خشب فيه براويز وصور وورد مجفف، كل حاجة متنسقة جوه.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%B5%D9%88%D8%B1%20%D9%88%D8%A8%D8%B1%D8%A7%D9%88%D9%8A%D8%B2" target="_blank" rel="noopener" aria-label="اطلب بوكس صور وبراويز على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-f" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس ساعة وصور">
+            <img class="in" src="img/box-f.webp" alt="بوكس هدايا فيه ساعة وبراويز صور" width="169" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس ساعة وصور</h3>
+            <p class="desc">ساعة وبراويز صور في بوكس واحد، للذكرى اللي عايز تحتفل بيها.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%B3%D8%A7%D8%B9%D8%A9%20%D9%88%D8%B5%D9%88%D8%B1" target="_blank" rel="noopener" aria-label="اطلب بوكس ساعة وصور على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-c" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس محفظة ومج وعطر">
+            <img class="in" src="img/box-c.webp" alt="بوكس هدايا محفظة ومج وعطر" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس محفظة ومج وعطر</h3>
+            <p class="desc">محفظة بحفر الاسم ومج وعطر في بوكس واحد. هدية عملية بتتفضل مفتوحة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D9%88%D9%85%D8%AC%20%D9%88%D8%B9%D8%B7%D8%B1" target="_blank" rel="noopener" aria-label="اطلب بوكس محفظة ومج وعطر على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-b" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس محفظة وحزام وساعة">
+            <img class="in" src="img/box-b.webp" alt="بوكس هدايا رجالي محفظة وحزام وساعة" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس محفظة وحزام وساعة</h3>
+            <p class="desc">طقم رجالي كامل: محفظة وحزام وساعة، كلهم بحفر الاسم.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D9%88%D8%AD%D8%B2%D8%A7%D9%85%20%D9%88%D8%B3%D8%A7%D8%B9%D8%A9" target="_blank" rel="noopener" aria-label="اطلب بوكس محفظة وحزام وساعة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-d" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس محفظة وساعة">
+            <img class="in" src="img/box-d.webp" alt="بوكس هدايا محفظة وساعة وعطر" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس محفظة وساعة</h3>
+            <p class="desc">محفظة بحفر الاسم وساعة وعطر في بوكس هدية مرتب.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D9%88%D8%B3%D8%A7%D8%B9%D8%A9" target="_blank" rel="noopener" aria-label="اطلب بوكس محفظة وساعة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-pens" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل بنس بحفر اسم">
+            <img class="in" src="img/men-pens.webp" alt="بنس معدني بحفر اسم" width="249" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بنس بحفر اسم</h3>
+            <p class="desc">بنس معدني بحفر اسم بخط عربي واضح.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%86%D8%B3%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85" target="_blank" rel="noopener" aria-label="اطلب بنس بحفر اسم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="deco-crescent-names" data-cat="decor">
+          <button class="card-media" type="button" aria-label="تفاصيل هلال بحفر أسماء">
+            <img class="in" src="img/deco-crescent-names.webp" alt="هلال خشب بحفر أسماء" width="240" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>هلال بحفر أسماء</h3>
+            <p class="desc">هلال خشب بحفر الأسماء وشمع صغيرة على ستاند.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%87%D9%84%D8%A7%D9%84%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A3%D8%B3%D9%85%D8%A7%D8%A1" target="_blank" rel="noopener" aria-label="اطلب هلال بحفر أسماء على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="acc-keychain-rose" data-cat="chains">
+          <button class="card-media" type="button" aria-label="تفاصيل ميدالية بحفر الاسم">
+            <img class="in" src="img/acc-keychain-rose.webp" alt="ميدالية أكريليك وردة بحفر اسم" width="300" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ميدالية بحفر الاسم</h3>
+            <p class="desc">اسم محفور على ميدالية، تتحط على المفتاح أو الشنطة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D9%84%D8%A7%D8%B3%D9%85" target="_blank" rel="noopener" aria-label="اطلب ميدالية بحفر الاسم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-rings-engraved" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل خواتم بحفر الأسماء">
+            <img class="in" src="img/men-rings-engraved.webp" alt="خواتم بحفر الأسماء والتاريخ" width="277" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>خواتم بحفر الأسماء</h3>
+            <p class="desc">خاتم أو دبل بحفر الأسماء والتاريخ من جوه.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AE%D9%88%D8%A7%D8%AA%D9%85%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D8%A1" target="_blank" rel="noopener" aria-label="اطلب خواتم بحفر الأسماء على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-rings-silver" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل دبل فضة">
+            <img class="in" src="img/men-rings-silver.webp" alt="دبل فضة" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>دبل فضة</h3>
+            <p class="desc">دبل فضة بتصميم ناعم، للخطوبة أو الذكرى السنوية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AF%D8%A8%D9%84%20%D9%81%D8%B6%D8%A9" target="_blank" rel="noopener" aria-label="اطلب دبل فضة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-canvas" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل كولاج صور مطبوعة">
+            <img class="in" src="img/print-canvas.webp" alt="كانفس كولاج صور" width="300" height="225" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>كولاج صور مطبوعة</h3>
+            <p class="desc">صورك مطبوعة ومترتبة على الحيطة كوحدة واحدة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%83%D9%88%D9%84%D8%A7%D8%AC%20%D8%B5%D9%88%D8%B1%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A9" target="_blank" rel="noopener" aria-label="اطلب كولاج صور مطبوعة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="acc-keychain-photos" data-cat="chains">
+          <button class="card-media" type="button" aria-label="تفاصيل ميداليات صور">
+            <img class="in" src="img/acc-keychain-photos.webp" alt="ميداليات صور" width="265" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ميداليات صور</h3>
+            <p class="desc">ميداليات فيها صور صغيرة، تختار الصور والعدد للتوزيع في المناسبات.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A7%D8%AA%20%D8%B5%D9%88%D8%B1" target="_blank" rel="noopener" aria-label="اطلب ميداليات صور على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-lighter" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل ولاعة بحفر اسم">
+            <img class="in" src="img/men-lighter.webp" alt="ولاعة بحفر اسم وإطار ذهبي" width="195" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ولاعة بحفر اسم</h3>
+            <p class="desc">ولاعة بحفر الاسم وإطار ذهبي.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%88%D9%84%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85" target="_blank" rel="noopener" aria-label="اطلب ولاعة بحفر اسم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-bracelet" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل إسوارة رجالي">
+            <img class="in" src="img/men-bracelet.webp" alt="إسوارة رجالي بحفر" width="300" height="289" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>إسوارة رجالي</h3>
+            <p class="desc">إسوارة ستانلس بحفر أو طباعة صورة، بتتلبس كل يوم.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A5%D8%B3%D9%88%D8%A7%D8%B1%D8%A9%20%D8%B1%D8%AC%D8%A7%D9%84%D9%8A" target="_blank" rel="noopener" aria-label="اطلب إسوارة رجالي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-lighter-big" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل ولاعة بحفر كبير">
+            <img class="in" src="img/men-lighter-big.webp" alt="ولاعة بحفر اسم كبير" width="289" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ولاعة بحفر كبير</h3>
+            <p class="desc">ولاعة بحفر اسم بخط كبير وتفاصيل ذهبية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%88%D9%84%D8%A7%D8%B9%D8%A9%20%D8%A8%D8%AD%D9%81%D8%B1%20%D9%83%D8%A8%D9%8A%D8%B1" target="_blank" rel="noopener" aria-label="اطلب ولاعة بحفر كبير على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-f" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محافظ مع صور">
+            <img class="in" src="img/wallet-f.webp" alt="محافظ بحفر اسم وصورة" width="300" height="248" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>محافظ مع صور</h3>
+            <p class="desc">محفظة بحفر الاسم وصورة الشخص على الوش التاني.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%20%D9%85%D8%B9%20%D8%B5%D9%88%D8%B1" target="_blank" rel="noopener" aria-label="اطلب محافظ مع صور على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-h" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس ترمس ومج">
+            <img class="in" src="img/box-h.webp" alt="بوكس هدايا فيه ترمس ومج مطبوعين" width="169" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس ترمس ومج</h3>
+            <p class="desc">ترمس ومج مطبوعين باسم أو صورة، في بوكس هدية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%AA%D8%B1%D9%85%D8%B3%20%D9%88%D9%85%D8%AC" target="_blank" rel="noopener" aria-label="اطلب بوكس ترمس ومج على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-wrapped" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل تغليف هدايا">
+            <img class="in" src="img/print-wrapped.webp" alt="تغليف هدايا بشريط" width="121" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>تغليف هدايا</h3>
+            <p class="desc">تغليف بشريط وكرت، بيكمّل الهدية ويوصلها جاهزة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AA%D8%BA%D9%84%D9%8A%D9%81%20%D9%87%D8%AF%D8%A7%D9%8A%D8%A7" target="_blank" rel="noopener" aria-label="اطلب تغليف هدايا على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-g" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس محفظة وساعة وترمس">
+            <img class="in" src="img/box-g.webp" alt="بوكس هدايا محفظة وساعة وترمس" width="226" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكس محفظة وساعة وترمس</h3>
+            <p class="desc">محفظة وساعة وترمس بحفر الاسم، في بوكس هدية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D9%88%D8%B3%D8%A7%D8%B9%D8%A9%20%D9%88%D8%AA%D8%B1%D9%85%D8%B3" target="_blank" rel="noopener" aria-label="اطلب بوكس محفظة وساعة وترمس على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-set" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل طقم ترمس">
+            <img class="in" src="img/mug-set.webp" alt="طقم ترمس بحفر الاسم" width="281" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>طقم ترمس</h3>
+            <p class="desc">طقم ترمس بحفر الاسم، مناسب للفريق أو الهدايا الجماعية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B7%D9%82%D9%85%20%D8%AA%D8%B1%D9%85%D8%B3" target="_blank" rel="noopener" aria-label="اطلب طقم ترمس على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="men-belt" data-cat="men">
+          <button class="card-media" type="button" aria-label="تفاصيل حزام جلد بحفر الاسم">
+            <img class="in" src="img/men-belt.webp" alt="حزام جلد بحفر اسم" width="240" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>حزام جلد بحفر الاسم</h3>
+            <p class="desc">حزام جلد بحفر الاسم، ومقاسه بيتظبط حسب الطلب.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%AD%D8%B2%D8%A7%D9%85%20%D8%AC%D9%84%D8%AF%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D9%84%D8%A7%D8%B3%D9%85" target="_blank" rel="noopener" aria-label="اطلب حزام جلد بحفر الاسم على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="acc-keychain-pink" data-cat="chains">
+          <button class="card-media" type="button" aria-label="تفاصيل ميدالية اسم وردي">
+            <img class="in" src="img/acc-keychain-pink.webp" alt="ميدالية أكريليك وردي بحفر اسم" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>ميدالية اسم وردي</h3>
+            <p class="desc">ميدالية أكريليك وردي بحفر الاسم، هدية صغيرة مع أي حاجة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D9%8A%D8%AF%D8%A7%D9%84%D9%8A%D8%A9%20%D8%A7%D8%B3%D9%85%20%D9%88%D8%B1%D8%AF%D9%8A" target="_blank" rel="noopener" aria-label="اطلب ميدالية اسم وردي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-e" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محافظ بألوان مختلفة">
+            <img class="in" src="img/wallet-e.webp" alt="محافظ جلد بألوان مختلفة" width="206" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>محافظ بألوان مختلفة</h3>
+            <p class="desc">نفس الحفر بدرجات جلد مختلفة، تختار اللون اللي يناسبه.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D8%A7%D9%81%D8%B8%20%D8%A8%D8%A3%D9%84%D9%88%D8%A7%D9%86%20%D9%85%D8%AE%D8%AA%D9%84%D9%81%D8%A9" target="_blank" rel="noopener" aria-label="اطلب محافظ بألوان مختلفة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-couple" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل مجات كابلز">
+            <img class="in" src="img/mug-couple.webp" alt="مجين كابلز بحفر الأسماء" width="214" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>مجات كابلز</h3>
+            <p class="desc">مجين بحفر الأسماء بشكل كارتوني لطيف، بيكملوا بعض.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AC%D8%A7%D8%AA%20%D9%83%D8%A7%D8%A8%D9%84%D8%B2" target="_blank" rel="noopener" aria-label="اطلب مجات كابلز على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="deco-mirror" data-cat="decor">
+          <button class="card-media" type="button" aria-label="تفاصيل مراية سحرية">
+            <img class="in" src="img/deco-mirror.webp" alt="مراية سحرية بإضاءة وصورة" width="298" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>مراية سحرية</h3>
+            <p class="desc">مراية بتعرض صورة أو رسالة لما النور ييجي عليها. تحفة على التسريحة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%B1%D8%A7%D9%8A%D8%A9%20%D8%B3%D8%AD%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener" aria-label="اطلب مراية سحرية على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="wallet-a" data-cat="wallets">
+          <button class="card-media" type="button" aria-label="تفاصيل محفظة جلد بحفر اسم ورسمة">
+            <img class="in" src="img/wallet-a.webp" alt="محفظة جلد بحفر اسم ورسمة" width="300" height="247" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>محفظة جلد بحفر اسم ورسمة</h3>
+            <p class="desc">محفظة جلد بحفر الاسم مع رسمة كرتونية على الغطا. الحفر ثابت مش بيتشال.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AD%D9%81%D8%B8%D8%A9%20%D8%AC%D9%84%D8%AF%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85%20%D9%88%D8%B1%D8%B3%D9%85%D8%A9" target="_blank" rel="noopener" aria-label="اطلب محفظة جلد بحفر اسم ورسمة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="bouquet-natural" data-cat="bouquets">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكيه ورد طبيعي">
+            <img class="in" src="img/bouquet-natural.webp" alt="بوكيه ورد طبيعي" width="270" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكيه ورد طبيعي</h3>
+            <p class="desc">ورد طبيعي متنسّق بإيد ومتغلّف بشكل أنيق، بيوصل طازة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D9%8A%D9%87%20%D9%88%D8%B1%D8%AF%20%D8%B7%D8%A8%D9%8A%D8%B9%D9%8A" target="_blank" rel="noopener" aria-label="اطلب بوكيه ورد طبيعي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="bouquet-satin-red" data-cat="bouquets">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكيه ورد ستان">
+            <img class="in" src="img/bouquet-satin-red.webp" alt="بوكيه ورد ستان أحمر" width="300" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكيه ورد ستان</h3>
+            <p class="desc">ورد ستان أحمر بتغليف أسود وشريط، بيفضل شكله زي أول يوم.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D9%8A%D9%87%20%D9%88%D8%B1%D8%AF%20%D8%B3%D8%AA%D8%A7%D9%86" target="_blank" rel="noopener" aria-label="اطلب بوكيه ورد ستان على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-notebook" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل نوتة الذكريات">
+            <img class="in" src="img/print-notebook.webp" alt="نوتة ذكريات بغلاف مطبوع" width="169" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>نوتة الذكريات</h3>
+            <p class="desc">نوتة سلك بغلاف مطبوع حسب الطلب، تختار الرسمة والاسم.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%86%D9%88%D8%AA%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA" target="_blank" rel="noopener" aria-label="اطلب نوتة الذكريات على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-xmas" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل مجات رأس السنة">
+            <img class="in" src="img/mug-xmas.webp" alt="مجات رأس السنة" width="170" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>مجات رأس السنة</h3>
+            <p class="desc">مجات برسومات رأس السنة والأسماء، للموسم والتوزيع.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AC%D8%A7%D8%AA%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9" target="_blank" rel="noopener" aria-label="اطلب مجات رأس السنة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-frame-photo" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل برواز صور خشبي">
+            <img class="in" src="img/print-frame-photo.webp" alt="برواز صور خشبي" width="224" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>برواز صور خشبي</h3>
+            <p class="desc">برواز بحجم مناسب لصورة واحدة كبيرة، خشب أو أسود.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D9%88%D8%A7%D8%B2%20%D8%B5%D9%88%D8%B1%20%D8%AE%D8%B4%D8%A8%D9%8A" target="_blank" rel="noopener" aria-label="اطلب برواز صور خشبي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="acc-necklace-photo" data-cat="chains">
+          <button class="card-media" type="button" aria-label="تفاصيل سلسلة بحفر اسم وصورة">
+            <img class="in" src="img/acc-necklace-photo.webp" alt="سلسلة دائرية بحفر اسم وصورة" width="300" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>سلسلة بحفر اسم وصورة</h3>
+            <p class="desc">ميدالية دائرية بحفر الاسم على وش وصورة على الوش التاني.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%B3%D9%84%D8%B3%D9%84%D8%A9%20%D8%A8%D8%AD%D9%81%D8%B1%20%D8%A7%D8%B3%D9%85%20%D9%88%D8%B5%D9%88%D8%B1%D8%A9" target="_blank" rel="noopener" aria-label="اطلب سلسلة بحفر اسم وصورة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="mug-magic" data-cat="mugs">
+          <button class="card-media" type="button" aria-label="تفاصيل مج سحري حراري">
+            <img class="in" src="img/mug-magic.webp" alt="مجات سحرية ظهرت عليها الصور" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>مج سحري حراري</h3>
+            <p class="desc">مج غامق، وبمجرد ما تحط فيه سخن الصورة أو الاسم بيظهر.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D9%85%D8%AC%20%D8%B3%D8%AD%D8%B1%D9%8A%20%D8%AD%D8%B1%D8%A7%D8%B1%D9%8A" target="_blank" rel="noopener" aria-label="اطلب مج سحري حراري على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-frame-engraved" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل برواز محفور بجملة">
+            <img class="in" src="img/print-frame-engraved.webp" alt="برواز خشب محفور بجملة وصورة" width="300" height="288" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>برواز محفور بجملة</h3>
+            <p class="desc">برواز خشب محفور بالليزر بجملة تختارها ومعاها الصورة.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D9%88%D8%A7%D8%B2%20%D9%85%D8%AD%D9%81%D9%88%D8%B1%20%D8%A8%D8%AC%D9%85%D9%84%D8%A9" target="_blank" rel="noopener" aria-label="اطلب برواز محفور بجملة على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="bouquet-71" data-cat="bouquets">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكيه ورد أبيض ووردي">
+            <img class="in" src="img/bouquet-71.webp" alt="بوكيه ورد أبيض ووردي" width="232" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>بوكيه ورد أبيض ووردي</h3>
+            <p class="desc">ورد أبيض ووردي بلون هادي، متغلّف ومتنسّق كهدية.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D9%8A%D9%87%20%D9%88%D8%B1%D8%AF%20%D8%A3%D8%A8%D9%8A%D8%B6%20%D9%88%D9%88%D8%B1%D8%AF%D9%8A" target="_blank" rel="noopener" aria-label="اطلب بوكيه ورد أبيض ووردي على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="print-collage-frame" data-cat="frames">
+          <button class="card-media" type="button" aria-label="تفاصيل برواز كولاج 30×40">
+            <img class="in" src="img/print-collage-frame.webp" alt="برواز كولاج صور 30×40 بجملة محفورة" width="225" height="300" loading="lazy" decoding="async">
+          </button>
+          <div class="card-body">
+            <h3>برواز كولاج 30×40</h3>
+            <p class="desc">كل صورك في برواز واحد 30×40، ومعاهم جملة محفورة تحت.</p>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D9%88%D8%A7%D8%B2%20%D9%83%D9%88%D9%84%D8%A7%D8%AC%2030%C3%9740" target="_blank" rel="noopener" aria-label="اطلب برواز كولاج 30×40 على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-sauvage-set" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل بوكس سوفاج — عطر وسبراي سفر وبودي سبلاش">
+            <img class="in" src="img/box-sauvage-set.webp" alt="بوكس هدايا سوفاج من Dior مفتوح وفيه العطر وسبراي صغير للسفر وBody Splash" width="600" height="800" loading="lazy" decoding="async">
+            <span class="tag ready">جاهز</span>
+          </button>
+          <div class="card-body">
+            <h3>بوكس سوفاج — عطر وسبراي سفر وبودي سبلاش</h3>
+            <p class="desc">رايحة خشبية عطرية جريئة، معروفة بثباتها وبتفضل معاك ساعات طويلة، ومناسبة أكتر للمسا والمناسبات. البوكس فيه تلات قطع: العطر، سبراي صغير للسفر، وBody Splash، فيطلع هدية كاملة جاهزة من غير ما تزوّد عليها حاجة.</p>
+            <span class="price">السعر والتفاصيل على واتساب.</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D9%88%D9%83%D8%B3%20%D8%B3%D9%88%D9%81%D8%A7%D8%AC%20%E2%80%94%20%D8%B9%D8%B7%D8%B1%20%D9%88%D8%B3%D8%A8%D8%B1%D8%A7%D9%8A%20%D8%B3%D9%81%D8%B1%20%D9%88%D8%A8%D9%88%D8%AF%D9%8A%20%D8%B3%D8%A8%D9%84%D8%A7%D8%B4" target="_blank" rel="noopener" aria-label="اطلب سوفاج على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-id="box-bonbon" data-cat="boxes">
+          <button class="card-media" type="button" aria-label="تفاصيل برفان أطفال💖">
+            <img class="in" src="img/box-bonbon.webp" alt="علب برفان أطفال بون بون باللون الوردي والأزرق بتصميمات كرتونية" width="600" height="800" loading="lazy" decoding="async">
+            <span class="tag ready">جاهز</span>
+          </button>
+          <div class="card-body">
+            <h3>برفان أطفال💖</h3>
+            <p class="desc">برفان أطفال من بون بون، عبوة بتصميم كرتوني وألوان مبهجة، برائحة حلوة ومنعشة. متوفر وردي وأزرق، وينفع هدية صغيرة لطفل.</p>
+            <span class="note">ملحوظة: تفاصيل الرائحة والمكونات ومدة الثبات غير موضحة على العبوات الظاهرة.</span>
+            <span class="price">السعر يتأكد من واتساب</span>
+            <div class="card-act">
+              <a class="btn wa" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%3A%20%D8%A8%D8%B1%D9%81%D8%A7%D9%86%20%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%D8%A8%D9%88%D9%86%20%D8%A8%D9%88%D9%86" target="_blank" rel="noopener" aria-label="اطلب برفان أطفال بون بون على واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg></a>
+              <button class="btn line" type="button">التفاصيل</button>
+            </div>
+          </div>
+        </article>
+      </div>
       <div class="more-wrap"><button class="more" id="moreBtn" type="button" hidden>شوف المزيد</button></div>
       <div class="empty" id="empty" hidden>
         <p class="empty-t">مفيش نتايج للبحث ده</p>
         <p>جرّب كلمة تانية، أو ابعتلنا على واتساب ووصفلنا اللي بتدور عليه.</p>
         <a class="btn solid" href="https://wa.me/201146235782" target="_blank" rel="noopener">اسأل على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ قسم: عن المحل (من ملف المستخدم 14 ديسمبر) ============ -->
+  <section class="rr-section" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">عن Roro Hand made</h2>
+
+    <div class="rr-about">
+      <div>
+        <p>
+          <b>Roro Hand made</b><br>
+          بتعمل هدايا مخصصة بالاسم والصورة، من الحفر والتغليف لحد إيدك. كل قطعة بنراجعها معاك قبل التنفيذ، ومن أول رسالة لحد التسليم إحنا معاك.
+        </p>
+        <p class="rr-policy">
+          <b>مهم قبل ما تطلب:</b> المنتجات اللي عليها اسم أو صورة بتتعمل مخصوص ليك، فمفيش استرجاع بعد الحفر. بنراجع معاك الاسم والتصميم قبل التنفيذ.
+        </p>
+        <!-- <img src="img/about-photo.webp" alt="تحضير هدية مخصصة بحفر الاسم في ورشة Roro Hand made" loading="lazy" width="800" height="600"> -->
       </div>
     </div>
   </section>
@@ -362,6 +1451,70 @@ html{overflow-x:hidden;overflow-x:clip}
     </div>
   </section>
 
+
+  <!-- REVIEWS-START -->
+  <section class="rr-section" id="reviews" aria-labelledby="rev-title">
+    <h2 id="rev-title">آراء العملاء</h2>
+    <p class="rr-lead">رسايل من عملاء استلموا طلباتهم.</p>
+    <div class="reviews-grid">
+      <figure class="review">
+        <img data-rev="1" src="img/reviews/review-prayer-set.webp" alt="سكرين شوت من رسالة عميل على واتساب بيشكر على طقم سجادة صلاة ومسبحة" width="720" height="820" loading="lazy" decoding="async">
+      </figure>
+      <figure class="review">
+        <img data-rev="2" src="img/reviews/review-photo-bouquet.webp" alt="سكرين شوت من رسالة عميلة على واتساب مع صورة بوكيه ورد مغلّف بصور فوتوغرافية" width="720" height="754" loading="lazy" decoding="async">
+      </figure>
+      <figure class="review">
+        <img data-rev="3" src="img/reviews/review-frame-thanks.webp" alt="سكرين شوت من رسالة شكر طويلة من عميلة بعد استلام تابلوه صور" width="720" height="670" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+  <!-- REVIEWS-END -->
+
+  <!-- ============ قسم: كيف تطلب (من ملف المستخدم 14 ديسمبر) ============ -->
+  <section class="rr-section" id="how-to-order" aria-labelledby="how-title">
+    <h2 id="how-title">كيف تطلب</h2>
+    <p class="rr-lead">الطلب كله على واتساب، من أول اختيار المنتج لحد التسليم.</p>
+
+    <ol class="rr-steps">
+      <li>
+        <div>
+          <strong>اختار المنتج</strong>
+          <span>اتفرج على الأعمال وحدد اللي عجبك، أو ضيفه لسلة الطلب.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>ابعتلنا التفاصيل على واتساب</strong>
+          <span>الاسم اللي هيتكتب، والصورة لو المنتج بصورة، وأي طلب خاص.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>نأكدلك السعر والمدة</strong>
+          <span>بنرد بالسعر النهائي ومدة التحضير قبل ما نبدأ أي شغل.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>الدفع وبداية التنفيذ</strong>
+          <span>الدفع عند الاستلام. بنحجز الطلب بعربون 100 جنيه، والباقي وقت الاستلام.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>التسليم</strong>
+          <span>التوصيل بمندوب أو بالبريد، والتكلفة والميعاد بنأكدهم على واتساب حسب المحافظة.</span>
+        </div>
+      </li>
+    </ol>
+
+    <div class="rr-facts">
+      <p><b>مدة التحضير</b> من 3 لـ 5 أيام حسب المنتج.</p>
+      <p><b>لو محتاجه في معاد معين:</b> قولنا التاريخ في أول رسالة ونقولك لو ينفع.</p>
+    </div>
+
+    <a class="rr-cta" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%87%D8%AF%D9%8A%D8%A9">ابدأ طلبك على واتساب</a>
+  </section>
 
   <section class="band" id="contact">
     <div class="wrap band-in">
@@ -387,11 +1540,17 @@ html{overflow-x:hidden;overflow-x:clip}
         <span>انستجرام</span>
       </a>
     </div>
+    <p class="foot-dev">
+      <span>للتواصل مع مصمم ومطوّر الموقع:</span>
+      <a href="https://www.instagram.com/X_jo_mohmed_X/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://wa.me/201149991917" target="_blank" rel="noopener">واتساب</a>
+    </p>
+
     <p class="foot-sig"><span class="sig-by" dir="ltr">Designed &amp; Developed by</span><a class="sig-name" href="https://www.instagram.com/X_jo_mohmed_X/" target="_blank" rel="noopener" dir="ltr">@X_jo_mohmed_X</a></p>
   </div>
 </footer>
 
-<a class="fab" href="https://wa.me/201146235782" target="_blank" rel="noopener" aria-label="كلمنا على واتساب">
+<a class="fab" href="https://wa.me/201146235782?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D9%87%D8%AF%D9%8A%D8%A9%20%D9%85%D9%86%20Roro%20Hand%20made" target="_blank" rel="noopener" aria-label="كلمنا على واتساب">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Z"/><path d="M8.6 8.9c0 3 2.5 5.5 5.5 5.5.6 0 1.2-.5 1.2-1.1 0-.3-.2-.5-.5-.6l-1.3-.5c-.3-.1-.5 0-.7.2l-.4.5a5.3 5.3 0 0 1-2.2-2.2l.5-.4c.2-.2.3-.4.2-.7l-.5-1.3c-.1-.3-.3-.5-.6-.5-.6 0-1.2.5-1.2 1.1Z"/></svg>
 </a>
 
@@ -432,14 +1591,7 @@ html{overflow-x:hidden;overflow-x:clip}
 </div>
 
 <noscript><p class="wrap" style="padding:20px 16px">الموقع محتاج جافاسكريبت عشان يعرض المنتجات. تقدر تتواصل معانا على واتساب: <a href="https://wa.me/201146235782">واتساب</a></p></noscript>
-<script src="140-assets1.js"></script>
-<script src="141-assets2.js"></script>
-<script src="142-assets3.js"></script>
-<script src="143-assets4.js"></script>
-<script src="144-assets5.js"></script>
-<script src="151-assets6.js"></script>
-<script src="148-assets7.js"></script>
-<script src="150-fonts.js"></script>
+<script src="140-assets1.js"></script><script src="141-assets2.js"></script><script src="142-assets3.js"></script><script src="143-assets4.js"></script><script src="144-assets5.js"></script><script src="151-assets6.js"></script><script src="148-assets7.js"></script><script src="sauvage.js"></script><script src="bonbon.js"></script>
 <script>(function(){var D=window.__IMGDATA||{};
 function key(v){if(!v)return null;var s=String(v);if(s.indexOf('data:')===0)return null;var m=s.match(/(img\/[^?#"']+\.webp|media\/[^?#"']+-poster\.jpg)/);return m?m[1]:null;}
 function fix(n){if(!n||n.nodeType!==1)return;var t=n.tagName;
@@ -454,12 +1606,13 @@ function get(k,cb){if(cache[k]){cb(cache[k]);return;}Promise.all(V[k].map(functi
 var dsc=Object.getOwnPropertyDescriptor(HTMLMediaElement.prototype,'src');
 function arm(v){var real=null;try{Object.defineProperty(v,'src',{configurable:true,get:function(){return real||'';},set:function(x){var k=String(x||'');if(!V[k]){real=k;try{dsc.set.call(v,x);}catch(e){}return;}var go=function(){get(k,function(u){try{dsc.set.call(v,u);}catch(e){v.setAttribute('src',u);}if(v.autoplay){var p=v.play();if(p&&p.catch)p.catch(function(){});}});};setTimeout(function(){if(v.autoplay){go();}else{v.addEventListener('pointerdown',go,{once:true});v.addEventListener('play',go,{once:true});}},0);}});}catch(e){}}
 var oc=document.createElement.bind(document);document.createElement=function(t,o){var e=oc(t,o);if(String(t).toLowerCase()==='video'){arm(e);}return e;};})();</script>
+
 <script>
 /* Roro Hand made - بيانات المنتجات */
 const WA_NUMBER = "201146235782";
 const CATS = [{"k": "all", "t": "الكل"}, {"k": "ready", "t": "بوكسات جاهزة"}, {"k": "wallets", "t": "المحافظ"}, {"k": "bouquets", "t": "بوكيهات الورد"}, {"k": "boxes", "t": "بوكسات الهدايا"}, {"k": "mugs", "t": "المجات والأكواب"}, {"k": "frames", "t": "البراويز والصور"}, {"k": "men", "t": "الهدايا الرجالي"}, {"k": "chains", "t": "السلاسل والميداليات"}, {"k": "decor", "t": "الديكور ورمضان"}, {"k": "shawls", "t": "أشمغة"}];
 const VIDEOS = [{"src": "media/9516dd69.mp4", "poster": "media/9516dd69-poster.jpg", "t": "بوكس رجالي كامل"}, {"src": "media/f39c602b.mp4", "poster": "media/f39c602b-poster.jpg", "t": "محفظة SAVFOX بحفر الاسم"}, {"src": "media/7c4be3f5.mp4", "poster": "media/7c4be3f5-poster.jpg", "t": "مج آيس كوفي زجاج"}, {"src": "media/magic-mirror.mp4", "poster": "media/magic-mirror-poster.jpg", "t": "مراية سحرية"}, {"src": "media/magic-mug.mp4", "poster": "media/magic-mug-poster.jpg", "t": "مج سحري حراري"}, {"src": "media/photo-wall.mp4", "poster": "media/photo-wall-poster.jpg", "t": "صور على الحيطة"}];
-const PRODUCTS_ALL = [{"id": "box-men-full", "name": "بوكس رجالي كامل", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "بوكس هدية متكامل: محفظة جلد بحفر الاسم وصورة، برفان سوفاج بحفر الاسم، إسوارة في علبة، لوح خشب محفور، وبوكس LOVE بالساعة والورد.", "contents": ["محفظة بحفر الاسم وصورة", "برفان سوفاج بحفر الاسم", "إسوارة", "لوح خشب محفور", "بوكس LOVE بالساعة والورد"], "imgs": ["box-men-full-1.webp", "box-men-full-2.webp"], "alt": "بوكس رجالي كامل فيه محفظة وبرفان وساعة وإسوارة", "video": {"src": "media/9516dd69.mp4", "poster": "media/9516dd69-poster.jpg"}}, {"id": "box-sauvage", "name": "بوكس سوفاج", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "علبة سوفاج من Dior فيها ٣ قطع: أفتر شيف سبراي، أفتر شيف سبراي سايز صغير، وبرفان سوفاج. بتتقدم كهدية زي ما هي.", "contents": ["أفتر شيف سبراي", "أفتر شيف سبراي سايز صغير", "برفان سوفاج"], "imgs": ["box-sauvage.webp"], "alt": "طقم سوفاج من Dior في علبته الأصلية"}, {"id": "box-love", "name": "بوكس LOVE", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "بوكس أسود مكتوب عليه LOVE بالذهبي، جواه ورد صناعي أحمر وساعة ستانلس.", "contents": ["ورد صناعي أحمر", "ساعة ستانلس"], "imgs": ["box-love.webp"], "alt": "بوكس LOVE أسود فيه ورد أحمر وساعة"}, {"id": "box-wallet-sweater", "name": "طقم محفظة وشال مطبوع", "cat": "shawls", "ready": true, "badge": "جديد", "desc": "محفظة جلد بحفر الاسم، مع شال أسود مطبوع عليه صورة واسم بخط عربي، متجهزين مع بعض كطقم هدية.", "contents": ["محفظة بحفر الاسم", "شال مطبوع بالصورة والاسم"], "imgs": ["box-wallet-sweater.webp"], "alt": "محفظة جلد وبلوفر مطبوع بالصورة", "cats": ["boxes"]}, {"id": "box-quran", "name": "مصحف مبطن بتغليف هدية", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "مصحف مبطن بقماش فيلور، متغلف بشريط وسبحة، ومتاح بأكثر من لون.", "contents": ["مصحف مبطن", "تغليف بشريط", "سبحة"], "imgs": ["box-quran.webp"], "alt": "مصاحف مبطنة بألوان مختلفة مع سجادة وسبحة"}, {"id": "wallet-savfox", "name": "محفظة SAVFOX بحفر الاسم", "cat": "wallets", "badge": "جديد", "desc": "محفظة SAVFOX بحفر اسم عربي على الوش، وجملة تختارها محفورة جوه.", "imgs": ["wallet-savfox-1.webp", "wallet-savfox-2.webp", "wallet-savfox-3.webp"], "alt": "محفظة SAVFOX جلد بحفر اسم عربي", "video": {"src": "media/f39c602b.mp4", "poster": "media/f39c602b-poster.jpg"}}, {"id": "mug-arabic", "name": "مجات بأسماء وجُمل عربية", "cat": "mugs", "badge": "جديد", "desc": "مجات مطبوع عليها اسم أو جملة بخط عربي، وفي منها كالندر وتصميمات كرتونية.", "imgs": ["mug-arabic.webp"], "alt": "مجات مطبوع عليها أسماء بخط عربي"}, {"id": "mug-iced", "name": "مج آيس كوفي زجاج بالصورة", "cat": "mugs", "badge": "جديد", "desc": "كوباية زجاج بغطاء خشب وشاليمو، مطبوع عليها رسمة كرتونية معمولة من صورة تختارها.", "imgs": ["mug-iced.webp"], "alt": "كوباية زجاج بغطاء خشب مطبوع عليها رسمة كابلز", "video": {"src": "media/7c4be3f5.mp4", "poster": "media/7c4be3f5-poster.jpg"}}, {"id": "perfume-sauvage", "name": "برفان سوفاج بحفر اسم عربي", "cat": "men", "badge": "جديد", "desc": "برفان سوفاج Eau de Parfum بحفر اسم عربي على الزجاجة.", "imgs": ["perfume-sauvage.webp"], "alt": "برفان سوفاج بحفر اسم عربي على الزجاجة"}, {"id": "challenge-box", "name": "حصالة التحدي", "cat": "decor", "badge": "جديد", "desc": "لوح خشب لتحدي الادخار: كل ما توفر مبلغ بتشطب رقمه لحد ما توصل للمبلغ المكتوب فوق. المبلغ اللي في الصورة مثال، وبيتطبع اللي تختاره.", "imgs": ["challenge-box.webp"], "alt": "لوح خشب لتحدي الادخار عليه أرقام ومبلغ مستهدف"}, {"id": "photo-canvas", "name": "تابلوة خشب بالصورة", "cat": "frames", "badge": "جديد", "desc": "صورتك مطبوعة على تابلوة خشب بإطار، بحجم يناسب الحيطة أو المكتب.", "imgs": ["photo-canvas.webp"], "alt": "تابلوة خشب مطبوع عليه صورة"}, {"id": "shawl-1", "name": "شال بحفر اسم عربي", "cat": "shawls", "badge": "جديد", "desc": "شال أسود مكتوب عليه اسم عربي بالخط الحر، بالاسم اللي تختاره.", "imgs": ["shawl-1.webp"], "alt": "شال أسود مكتوب عليه اسم عربي بخط أبيض"}, {"id": "scrapbook-1", "name": "نوت بوك لتجميع الذكريات", "cat": "frames", "badge": "جديد", "desc": "نوت بوك بيتجمع فيه ذكرياتك: صور مطبوعة، ستيكرز، ورق كرافت، أزهار مجففة، وكتابة بإيدك. بيتعمل بالطلب.", "imgs": ["scrapbook-1.webp"], "alt": "نوت بوك أسود مجمّع فيه صور وستيكرز وأزهار مجففة"}, {"id": "card-message", "name": "كارت رسالة مطبوع", "cat": "frames", "desc": "كارت مطبوع برسالة أو دعاء تختاره، بيتحط جوه المحفظة أو مع الهدية.", "imgs": ["card-message.webp"], "alt": "كارت مطبوع برسالة"}, {"id": "men-rings-black", "name": "طقم خواتم سوداء", "cat": "men", "desc": "طقم خواتم بتصميم مطفي، شكل شبابي وسهل التنسيق.", "imgs": ["men-rings-black.webp"], "alt": "طقم خواتم سوداء"}, {"id": "wallet-b", "name": "محفظة بحفر اسم وصورة", "cat": "wallets", "desc": "محفظة جلد بحفر الاسم ومعاه صورة أو تاريخ على الوش.", "imgs": ["wallet-b.webp"], "alt": "محفظة جلد بحفر اسم وصورة"}, {"id": "box-dried", "name": "بوكس ورد مجفف", "cat": "bouquets", "desc": "بوكس خشب فيه ورد مجفف والأسماء والتاريخ محفورين على الغطا.", "imgs": ["box-dried.webp"], "alt": "بوكس خشب بالورد المجفف والأسماء"}, {"id": "acc-necklace", "name": "عقد اسم أكريليك", "cat": "chains", "desc": "عقد أكريليك بحفر الاسم بخط عربي، خفيف على الرقبة.", "imgs": ["acc-necklace.webp"], "alt": "عقد أكريليك بحفر اسم"}, {"id": "deco-ramadan-gold", "name": "ديكور رمضان ذهبي", "cat": "decor", "desc": "هلال ومسجد بحفر ذهبي على ستاند.", "imgs": ["deco-ramadan-gold.webp"], "alt": "ديكور رمضان ذهبي"}, {"id": "wallet-c", "name": "محفظة بحفر اسم عربي", "cat": "wallets", "desc": "اسم عربي بخط أنيق محفور على المحفظة، أسود أو بني.", "imgs": ["wallet-c.webp"], "alt": "محافظ جلد بحفر أسماء عربية"}, {"id": "deco-ramadan-arch", "name": "قوس رمضان أكريليك", "cat": "decor", "desc": "قوس أكريليك ذهبي بحفر المسجد، للطربيزة أو الرف.", "imgs": ["deco-ramadan-arch.webp"], "alt": "قوس أكريليك ذهبي بحفر مسجد"}, {"id": "mug-tumbler", "name": "ترمس بحفر ليزر", "cat": "mugs", "desc": "ترمس ستانلس بحفر الاسم أو الرسمة، بيحفظ السخونة طول اليوم.", "imgs": ["mug-tumbler.webp"], "alt": "ترمس بحفر ليزر"}, {"id": "wallet-pen", "name": "محفظة وقلم بحفر الاسم", "cat": "wallets", "desc": "محفظة جلد وقلم بحفر الاسم، طقم هدية رجالي.", "imgs": ["wallet-pen.webp"], "alt": "محفظة وقلم بحفر الاسم"}, {"id": "mug-glasses", "name": "كوبيات زجاج كابلز", "cat": "mugs", "desc": "كوبين زجاج بحفر الأسماء أو رسالة صغيرة.", "imgs": ["mug-glasses.webp"], "alt": "كوبين زجاج بحفر الأسماء"}, {"id": "mug-tall", "name": "ترمس طويل", "cat": "mugs", "desc": "ترمس طويل بحفر اسم بخط كبير، شكله فخم على المكتب.", "imgs": ["mug-tall.webp"], "alt": "ترمس طويل بحفر اسم"}, {"id": "print-quotes", "name": "لوحات اقتباسات", "cat": "frames", "desc": "براويز فيها اقتباس بخط عربي أو صورة، تتعلّق زي ما هي.", "imgs": ["print-quotes.webp"], "alt": "لوحات براويز باقتباسات"}, {"id": "print-gold-frames", "name": "براويز ذهبية بصور", "cat": "frames", "desc": "ثلاث براويز بإطار ذهبي بصورك، تتنسق على الحيطة كوحدة.", "imgs": ["print-gold-frames.webp"], "alt": "براويز ذهبية بصور"}, {"id": "print-wall-art", "name": "لوحات فنية للحيطة", "cat": "frames", "desc": "لوحات مطبوعة بإطار، تختار الصورة أو الرسمة.", "imgs": ["print-wall-art.webp"], "alt": "لوحات فنية بإطار"}, {"id": "print-wheel", "name": "عجلة صور خشب", "cat": "frames", "desc": "عجلة خشب بتلف فيها كذا صورة مع ورد مجفف.", "imgs": ["print-wheel.webp"], "alt": "عجلة صور خشب بالورد المجفف"}, {"id": "deco-crescent", "name": "هلال رمضان كريم", "cat": "decor", "desc": "هلال أكريليك بحفر «رمضان كريم» على ستاند خشب.", "imgs": ["deco-crescent.webp"], "alt": "هلال أكريليك رمضان كريم"}, {"id": "deco-ramadan-wood", "name": "لوحة رمضان كريم", "cat": "decor", "desc": "لوحة خشب بتصميم مسجد وهلال ونجمة.", "imgs": ["deco-ramadan-wood.webp"], "alt": "لوحة خشب رمضان كريم"}, {"id": "wallet-d", "name": "محفظة بحفر بورتريه", "cat": "wallets", "desc": "صورة شخصية محفورة على المحفظة بخطوط دقيقة.", "imgs": ["wallet-d.webp"], "alt": "محفظة بحفر بورتريه"}, {"id": "wallet-set2", "name": "طقم محافظ بأسماء عربية", "cat": "wallets", "desc": "أكثر من محفظة بأسماء مختلفة، كل واحدة بحفر خط أنيق.", "imgs": ["wallet-set2.webp"], "alt": "طقم محافظ بحفر أسماء عربية"}, {"id": "box-a", "name": "بوكس محفظة وساعة وعطر", "cat": "boxes", "desc": "محفظة بحفر الاسم وساعة وعطر ووردة، مرتبين في بوكس جاهز للإهداء.", "imgs": ["box-a.webp"], "alt": "بوكس هدايا فيه محفظة وساعة وعطر"}, {"id": "box-e", "name": "بوكس صور وبراويز", "cat": "boxes", "desc": "بوكس خشب فيه براويز وصور وورد مجفف، كل حاجة متنسقة جوه.", "imgs": ["box-e.webp"], "alt": "بوكس هدايا فيه براويز وصور"}, {"id": "box-f", "name": "بوكس ساعة وصور", "cat": "boxes", "desc": "ساعة وبراويز صور في بوكس واحد، للذكرى اللي عايز تحتفل بيها.", "imgs": ["box-f.webp"], "alt": "بوكس هدايا فيه ساعة وبراويز صور"}, {"id": "box-c", "name": "بوكس محفظة ومج وعطر", "cat": "boxes", "desc": "محفظة بحفر الاسم ومج وعطر في بوكس واحد. هدية عملية بتتفضل مفتوحة.", "imgs": ["box-c.webp"], "alt": "بوكس هدايا محفظة ومج وعطر"}, {"id": "box-b", "name": "بوكس محفظة وحزام وساعة", "cat": "boxes", "desc": "طقم رجالي كامل: محفظة وحزام وساعة، كلهم بحفر الاسم.", "imgs": ["box-b.webp"], "alt": "بوكس هدايا رجالي محفظة وحزام وساعة"}, {"id": "box-d", "name": "بوكس محفظة وساعة", "cat": "boxes", "desc": "محفظة بحفر الاسم وساعة وعطر في بوكس هدية مرتب.", "imgs": ["box-d.webp"], "alt": "بوكس هدايا محفظة وساعة وعطر"}, {"id": "men-pens", "name": "بنس بحفر اسم", "cat": "men", "desc": "بنس معدني بحفر اسم بخط عربي واضح.", "imgs": ["men-pens.webp"], "alt": "بنس معدني بحفر اسم"}, {"id": "deco-crescent-names", "name": "هلال بحفر أسماء", "cat": "decor", "desc": "هلال خشب بحفر الأسماء وشمع صغيرة على ستاند.", "imgs": ["deco-crescent-names.webp"], "alt": "هلال خشب بحفر أسماء"}, {"id": "acc-keychain-rose", "name": "ميدالية بحفر الاسم", "cat": "chains", "desc": "اسم محفور على ميدالية، تتحط على المفتاح أو الشنطة.", "imgs": ["acc-keychain-rose.webp"], "alt": "ميدالية أكريليك وردة بحفر اسم"}, {"id": "men-rings-engraved", "name": "خواتم بحفر الأسماء", "cat": "men", "desc": "خاتم أو دبل بحفر الأسماء والتاريخ من جوه.", "imgs": ["men-rings-engraved.webp"], "alt": "خواتم بحفر الأسماء والتاريخ"}, {"id": "men-rings-silver", "name": "دبل فضة", "cat": "men", "desc": "دبل فضة بتصميم ناعم، للخطوبة أو الذكرى السنوية.", "imgs": ["men-rings-silver.webp"], "alt": "دبل فضة"}, {"id": "print-canvas", "name": "كولاج صور مطبوعة", "cat": "frames", "desc": "صورك مطبوعة ومترتبة على الحيطة كوحدة واحدة.", "imgs": ["print-canvas.webp"], "alt": "كانفس كولاج صور"}, {"id": "acc-keychain-photos", "name": "ميداليات صور", "cat": "chains", "desc": "ميداليات فيها صور صغيرة، تختار الصور والعدد للتوزيع في المناسبات.", "imgs": ["acc-keychain-photos.webp"], "alt": "ميداليات صور"}, {"id": "men-lighter", "name": "ولاعة بحفر اسم", "cat": "men", "desc": "ولاعة بحفر الاسم وإطار ذهبي.", "imgs": ["men-lighter.webp"], "alt": "ولاعة بحفر اسم وإطار ذهبي"}, {"id": "men-bracelet", "name": "إسوارة رجالي", "cat": "men", "desc": "إسوارة ستانلس بحفر أو طباعة صورة، بتتلبس كل يوم.", "imgs": ["men-bracelet.webp"], "alt": "إسوارة رجالي بحفر"}, {"id": "men-lighter-big", "name": "ولاعة بحفر كبير", "cat": "men", "desc": "ولاعة بحفر اسم بخط كبير وتفاصيل ذهبية.", "imgs": ["men-lighter-big.webp"], "alt": "ولاعة بحفر اسم كبير"}, {"id": "wallet-f", "name": "محافظ مع صور", "cat": "wallets", "desc": "محفظة بحفر الاسم وصورة الشخص على الوش التاني.", "imgs": ["wallet-f.webp"], "alt": "محافظ بحفر اسم وصورة"}, {"id": "box-h", "name": "بوكس ترمس ومج", "cat": "boxes", "desc": "ترمس ومج مطبوعين باسم أو صورة، في بوكس هدية.", "imgs": ["box-h.webp"], "alt": "بوكس هدايا فيه ترمس ومج مطبوعين"}, {"id": "print-wrapped", "name": "تغليف هدايا", "cat": "frames", "desc": "تغليف بشريط وكرت، بيكمّل الهدية ويوصلها جاهزة.", "imgs": ["print-wrapped.webp"], "alt": "تغليف هدايا بشريط"}, {"id": "box-g", "name": "بوكس محفظة وساعة وترمس", "cat": "boxes", "desc": "محفظة وساعة وترمس بحفر الاسم، في بوكس هدية.", "imgs": ["box-g.webp"], "alt": "بوكس هدايا محفظة وساعة وترمس"}, {"id": "mug-set", "name": "طقم ترمس", "cat": "mugs", "desc": "طقم ترمس بحفر الاسم، مناسب للفريق أو الهدايا الجماعية.", "imgs": ["mug-set.webp"], "alt": "طقم ترمس بحفر الاسم"}, {"id": "men-belt", "name": "حزام جلد بحفر الاسم", "cat": "men", "desc": "حزام جلد بحفر الاسم، ومقاسه بيتظبط حسب الطلب.", "imgs": ["men-belt.webp"], "alt": "حزام جلد بحفر اسم"}, {"id": "acc-keychain-pink", "name": "ميدالية اسم وردي", "cat": "chains", "desc": "ميدالية أكريليك وردي بحفر الاسم، هدية صغيرة مع أي حاجة.", "imgs": ["acc-keychain-pink.webp"], "alt": "ميدالية أكريليك وردي بحفر اسم"}, {"id": "wallet-e", "name": "محافظ بألوان مختلفة", "cat": "wallets", "desc": "نفس الحفر بدرجات جلد مختلفة، تختار اللون اللي يناسبه.", "imgs": ["wallet-e.webp"], "alt": "محافظ جلد بألوان مختلفة"}, {"id": "mug-couple", "name": "مجات كابلز", "cat": "mugs", "desc": "مجين بحفر الأسماء بشكل كارتوني لطيف، بيكملوا بعض.", "imgs": ["mug-couple.webp"], "alt": "مجين كابلز بحفر الأسماء"}, {"id": "deco-mirror", "name": "مراية سحرية", "cat": "decor", "desc": "مراية بتعرض صورة أو رسالة لما النور ييجي عليها. تحفة على التسريحة.", "imgs": ["deco-mirror.webp"], "alt": "مراية سحرية بإضاءة وصورة"}, {"id": "wallet-a", "name": "محفظة جلد بحفر اسم ورسمة", "cat": "wallets", "desc": "محفظة جلد بحفر الاسم مع رسمة كرتونية على الغطا. الحفر ثابت مش بيتشال.", "imgs": ["wallet-a.webp"], "alt": "محفظة جلد بحفر اسم ورسمة"}, {"id": "bouquet-natural", "name": "بوكيه ورد طبيعي", "cat": "bouquets", "desc": "ورد طبيعي متنسّق بإيد ومتغلّف بشكل أنيق، بيوصل طازة.", "imgs": ["bouquet-natural.webp"], "alt": "بوكيه ورد طبيعي"}, {"id": "bouquet-satin-red", "name": "بوكيه ورد ستان", "cat": "bouquets", "desc": "ورد ستان أحمر بتغليف أسود وشريط، بيفضل شكله زي أول يوم.", "imgs": ["bouquet-satin-red.webp"], "alt": "بوكيه ورد ستان أحمر"}, {"id": "print-notebook", "name": "نوتة الذكريات", "cat": "frames", "desc": "نوتة سلك بغلاف مطبوع حسب الطلب، تختار الرسمة والاسم.", "imgs": ["print-notebook.webp"], "alt": "نوتة ذكريات بغلاف مطبوع"}, {"id": "bouquet-photo-sticks", "hidden": true, "name": "بوكيه صور على أعواد خشب", "cat": "bouquets", "desc": "ورد مجفف وفي وسطه صور صغيرة على أعواد خشب. الورد والذكرى في هدية واحدة.", "imgs": ["bouquet-photo-sticks.webp"], "alt": "بوكيه صور على أعواد خشب"}, {"id": "mug-xmas", "name": "مجات رأس السنة", "cat": "mugs", "desc": "مجات برسومات رأس السنة والأسماء، للموسم والتوزيع.", "imgs": ["mug-xmas.webp"], "alt": "مجات رأس السنة"}, {"id": "print-frame-photo", "name": "برواز صور خشبي", "cat": "frames", "desc": "برواز بحجم مناسب لصورة واحدة كبيرة، خشب أو أسود.", "imgs": ["print-frame-photo.webp"], "alt": "برواز صور خشبي"}, {"id": "acc-necklace-photo", "name": "سلسلة بحفر اسم وصورة", "cat": "chains", "desc": "ميدالية دائرية بحفر الاسم على وش وصورة على الوش التاني.", "imgs": ["acc-necklace-photo.webp"], "alt": "سلسلة دائرية بحفر اسم وصورة"}, {"id": "mug-magic", "name": "مج سحري حراري", "cat": "mugs", "desc": "مج غامق، وبمجرد ما تحط فيه سخن الصورة أو الاسم بيظهر.", "imgs": ["mug-magic.webp"], "alt": "مجات سحرية ظهرت عليها الصور"}, {"id": "print-frame-engraved", "name": "برواز محفور بجملة", "cat": "frames", "desc": "برواز خشب محفور بالليزر بجملة تختارها ومعاها الصورة.", "imgs": ["print-frame-engraved.webp"], "alt": "برواز خشب محفور بجملة وصورة"}, {"id": "bouquet-71", "name": "بوكيه ورد أبيض ووردي", "cat": "bouquets", "desc": "ورد أبيض ووردي بلون هادي، متغلّف ومتنسّق كهدية.", "imgs": ["bouquet-71.webp"], "alt": "بوكيه ورد أبيض ووردي"}, {"id": "print-collage-frame", "name": "برواز كولاج 30×40", "cat": "frames", "desc": "كل صورك في برواز واحد 30×40، ومعاهم جملة محفورة تحت.", "imgs": ["print-collage-frame.webp"], "alt": "برواز كولاج صور 30×40 بجملة محفورة"}, {"id": "bouquet-photo-white", "hidden": true, "name": "بوكيه صور بالشريط الأبيض", "cat": "bouquets", "desc": "صوركم مطبوعة ومترتبة على شكل بوكيه ورد، متغلّف بشريط ساتان.", "imgs": ["bouquet-photo-white.webp"], "alt": "بوكيه صور متغلّف بشريط أبيض"}, {"id": "bouquet-photo-frame", "hidden": true, "name": "بوكيه صور أزرق مع برواز", "cat": "bouquets", "desc": "بوكيه صور أزرق ومعاه برواز كولاج بنفس الصور.", "imgs": ["bouquet-photo-frame.webp"], "alt": "بوكيه صور أزرق مع برواز كولاج"}, {"id": "bouquet-photo-blue", "hidden": true, "name": "بوكيه صور ستان أزرق", "cat": "bouquets", "desc": "بوكيهين صور بتغليف ستان أزرق، تختار الصور وعددها.", "imgs": ["bouquet-photo-blue.webp"], "alt": "بوكيهين صور ستان أزرق"}];
+const PRODUCTS_ALL = [{"id": "box-bonbon", "name": "برفان أطفال💖", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "برفان أطفال من بون بون، عبوة بتصميم كرتوني وألوان مبهجة، برائحة حلوة ومنعشة. متوفر وردي وأزرق، وينفع هدية صغيرة لطفل.", "contents": ["برفان أطفال بون بون — وردي", "برفان أطفال بون بون — أزرق"], "imgs": ["box-bonbon.webp"], "alt": "علب برفان أطفال بون بون باللون الوردي والأزرق بتصميمات كرتونية"}, {"id": "box-sauvage-set", "name": "بوكس سوفاج — عطر وسبراي سفر وبودي سبلاش", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "رايحة خشبية عطرية جريئة، معروفة بثباتها وبتفضل معاك ساعات طويلة، ومناسبة أكتر للمسا والمناسبات. البوكس فيه تلات قطع: العطر، سبراي صغير للسفر، وBody Splash، فيطلع هدية كاملة جاهزة من غير ما تزوّد عليها حاجة.", "contents": ["العطر", "سبراي صغير للسفر", "Body Splash"], "imgs": ["box-sauvage-set.webp"], "alt": "بوكس هدايا سوفاج من Dior مفتوح وفيه العطر وسبراي صغير للسفر وBody Splash"}, {"id": "box-men-full", "name": "بوكس رجالي كامل", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "بوكس هدية متكامل: محفظة جلد بحفر الاسم وصورة، برفان سوفاج بحفر الاسم، إسوارة في علبة، لوح خشب محفور، وبوكس LOVE بالساعة والورد.", "contents": ["محفظة بحفر الاسم وصورة", "برفان سوفاج بحفر الاسم", "إسوارة", "لوح خشب محفور", "بوكس LOVE بالساعة والورد"], "imgs": ["box-men-full-1.webp", "box-men-full-2.webp"], "alt": "بوكس رجالي كامل فيه محفظة وبرفان وساعة وإسوارة", "video": {"src": "media/9516dd69.mp4", "poster": "media/9516dd69-poster.jpg"}}, {"id": "box-sauvage", "name": "بوكس سوفاج — عطر وأفتر شيف", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "علبة سوفاج من Dior فيها ٣ قطع: أفتر شيف سبراي، أفتر شيف سبراي سايز صغير، وبرفان سوفاج. بتتقدم كهدية زي ما هي.", "contents": ["أفتر شيف سبراي", "أفتر شيف سبراي سايز صغير", "برفان سوفاج"], "imgs": ["box-sauvage.webp"], "alt": "طقم سوفاج من Dior في علبته الأصلية"}, {"id": "box-love", "name": "بوكس LOVE", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "بوكس أسود مكتوب عليه LOVE بالذهبي، جواه ورد صناعي أحمر وساعة ستانلس.", "contents": ["ورد صناعي أحمر", "ساعة ستانلس"], "imgs": ["box-love.webp"], "alt": "بوكس LOVE أسود فيه ورد أحمر وساعة"}, {"id": "box-wallet-sweater", "name": "طقم محفظة وشال مطبوع", "cat": "shawls", "ready": true, "badge": "جديد", "desc": "محفظة جلد بحفر الاسم، مع شال أسود مطبوع عليه صورة واسم بخط عربي، متجهزين مع بعض كطقم هدية.", "contents": ["محفظة بحفر الاسم", "شال مطبوع بالصورة والاسم"], "imgs": ["box-wallet-sweater.webp"], "alt": "محفظة جلد وبلوفر مطبوع بالصورة", "cats": ["boxes"]}, {"id": "box-quran", "name": "مصحف مبطن بتغليف هدية", "cat": "boxes", "ready": true, "badge": "جديد", "desc": "مصحف مبطن بقماش فيلور، متغلف بشريط وسبحة، ومتاح بأكثر من لون.", "contents": ["مصحف مبطن", "تغليف بشريط", "سبحة"], "imgs": ["box-quran.webp"], "alt": "مصاحف مبطنة بألوان مختلفة مع سجادة وسبحة"}, {"id": "wallet-savfox", "name": "محفظة SAVFOX بحفر الاسم", "cat": "wallets", "badge": "جديد", "desc": "محفظة SAVFOX بحفر اسم عربي على الوش، وجملة تختارها محفورة جوه.", "imgs": ["wallet-savfox-1.webp", "wallet-savfox-2.webp", "wallet-savfox-3.webp"], "alt": "محفظة SAVFOX جلد بحفر اسم عربي", "video": {"src": "media/f39c602b.mp4", "poster": "media/f39c602b-poster.jpg"}}, {"id": "mug-arabic", "name": "مجات بأسماء وجُمل عربية", "cat": "mugs", "badge": "جديد", "desc": "مجات مطبوع عليها اسم أو جملة بخط عربي، وفي منها كالندر وتصميمات كرتونية.", "imgs": ["mug-arabic.webp"], "alt": "مجات مطبوع عليها أسماء بخط عربي"}, {"id": "mug-iced", "name": "مج آيس كوفي زجاج بالصورة", "cat": "mugs", "badge": "جديد", "desc": "كوباية زجاج بغطاء خشب وشاليمو، مطبوع عليها رسمة كرتونية معمولة من صورة تختارها.", "imgs": ["mug-iced.webp"], "alt": "كوباية زجاج بغطاء خشب مطبوع عليها رسمة كابلز", "video": {"src": "media/7c4be3f5.mp4", "poster": "media/7c4be3f5-poster.jpg"}}, {"id": "perfume-sauvage", "name": "برفان سوفاج بحفر اسم عربي", "cat": "men", "badge": "جديد", "desc": "برفان سوفاج Eau de Parfum بحفر اسم عربي على الزجاجة.", "imgs": ["perfume-sauvage.webp"], "alt": "برفان سوفاج بحفر اسم عربي على الزجاجة"}, {"id": "challenge-box", "name": "حصالة التحدي", "cat": "decor", "badge": "جديد", "desc": "لوح خشب لتحدي الادخار: كل ما توفر مبلغ بتشطب رقمه لحد ما توصل للمبلغ المكتوب فوق. المبلغ اللي في الصورة مثال، وبيتطبع اللي تختاره.", "imgs": ["challenge-box.webp"], "alt": "لوح خشب لتحدي الادخار عليه أرقام ومبلغ مستهدف"}, {"id": "photo-canvas", "name": "تابلوة خشب بالصورة", "cat": "frames", "badge": "جديد", "desc": "صورتك مطبوعة على تابلوة خشب بإطار، بحجم يناسب الحيطة أو المكتب.", "imgs": ["photo-canvas.webp"], "alt": "تابلوة خشب مطبوع عليه صورة"}, {"id": "shawl-1", "name": "شال بحفر اسم عربي", "cat": "shawls", "badge": "جديد", "desc": "شال أسود مكتوب عليه اسم عربي بالخط الحر، بالاسم اللي تختاره.", "imgs": ["shawl-1.webp"], "alt": "شال أسود مكتوب عليه اسم عربي بخط أبيض"}, {"id": "scrapbook-1", "name": "نوت بوك لتجميع الذكريات", "cat": "frames", "badge": "جديد", "desc": "نوت بوك بيتجمع فيه ذكرياتك: صور مطبوعة، ستيكرز، ورق كرافت، أزهار مجففة، وكتابة بإيدك. بيتعمل بالطلب.", "imgs": ["scrapbook-1.webp"], "alt": "نوت بوك أسود مجمّع فيه صور وستيكرز وأزهار مجففة"}, {"id": "card-message", "name": "كارت رسالة مطبوع", "cat": "frames", "desc": "كارت مطبوع برسالة أو دعاء تختاره، بيتحط جوه المحفظة أو مع الهدية.", "imgs": ["card-message.webp"], "alt": "كارت مطبوع برسالة"}, {"id": "men-rings-black", "name": "طقم خواتم سوداء", "cat": "men", "desc": "طقم خواتم بتصميم مطفي، شكل شبابي وسهل التنسيق.", "imgs": ["men-rings-black.webp"], "alt": "طقم خواتم سوداء"}, {"id": "wallet-b", "name": "محفظة بحفر اسم وصورة", "cat": "wallets", "desc": "محفظة جلد بحفر الاسم ومعاه صورة أو تاريخ على الوش.", "imgs": ["wallet-b.webp"], "alt": "محفظة جلد بحفر اسم وصورة"}, {"id": "box-dried", "name": "بوكس ورد مجفف", "cat": "bouquets", "desc": "بوكس خشب فيه ورد مجفف والأسماء والتاريخ محفورين على الغطا.", "imgs": ["box-dried.webp"], "alt": "بوكس خشب بالورد المجفف والأسماء"}, {"id": "acc-necklace", "name": "عقد اسم أكريليك", "cat": "chains", "desc": "عقد أكريليك بحفر الاسم بخط عربي، خفيف على الرقبة.", "imgs": ["acc-necklace.webp"], "alt": "عقد أكريليك بحفر اسم"}, {"id": "deco-ramadan-gold", "name": "ديكور رمضان ذهبي", "cat": "decor", "desc": "هلال ومسجد بحفر ذهبي على ستاند.", "imgs": ["deco-ramadan-gold.webp"], "alt": "ديكور رمضان ذهبي"}, {"id": "wallet-c", "name": "محفظة بحفر اسم عربي", "cat": "wallets", "desc": "اسم عربي بخط أنيق محفور على المحفظة، أسود أو بني.", "imgs": ["wallet-c.webp"], "alt": "محافظ جلد بحفر أسماء عربية"}, {"id": "deco-ramadan-arch", "name": "قوس رمضان أكريليك", "cat": "decor", "desc": "قوس أكريليك ذهبي بحفر المسجد، للطربيزة أو الرف.", "imgs": ["deco-ramadan-arch.webp"], "alt": "قوس أكريليك ذهبي بحفر مسجد"}, {"id": "mug-tumbler", "name": "ترمس بحفر ليزر", "cat": "mugs", "desc": "ترمس ستانلس بحفر الاسم أو الرسمة، بيحفظ السخونة طول اليوم.", "imgs": ["mug-tumbler.webp"], "alt": "ترمس بحفر ليزر"}, {"id": "wallet-pen", "name": "محفظة وقلم بحفر الاسم", "cat": "wallets", "desc": "محفظة جلد وقلم بحفر الاسم، طقم هدية رجالي.", "imgs": ["wallet-pen.webp"], "alt": "محفظة وقلم بحفر الاسم"}, {"id": "mug-glasses", "name": "كوبيات زجاج كابلز", "cat": "mugs", "desc": "كوبين زجاج بحفر الأسماء أو رسالة صغيرة.", "imgs": ["mug-glasses.webp"], "alt": "كوبين زجاج بحفر الأسماء"}, {"id": "mug-tall", "name": "ترمس طويل", "cat": "mugs", "desc": "ترمس طويل بحفر اسم بخط كبير، شكله فخم على المكتب.", "imgs": ["mug-tall.webp"], "alt": "ترمس طويل بحفر اسم"}, {"id": "print-quotes", "name": "لوحات اقتباسات", "cat": "frames", "desc": "براويز فيها اقتباس بخط عربي أو صورة، تتعلّق زي ما هي.", "imgs": ["print-quotes.webp"], "alt": "لوحات براويز باقتباسات"}, {"id": "print-gold-frames", "name": "براويز ذهبية بصور", "cat": "frames", "desc": "ثلاث براويز بإطار ذهبي بصورك، تتنسق على الحيطة كوحدة.", "imgs": ["print-gold-frames.webp"], "alt": "براويز ذهبية بصور"}, {"id": "print-wall-art", "name": "لوحات فنية للحيطة", "cat": "frames", "desc": "لوحات مطبوعة بإطار، تختار الصورة أو الرسمة.", "imgs": ["print-wall-art.webp"], "alt": "لوحات فنية بإطار"}, {"id": "print-wheel", "name": "عجلة صور خشب", "cat": "frames", "desc": "عجلة خشب بتلف فيها كذا صورة مع ورد مجفف.", "imgs": ["print-wheel.webp"], "alt": "عجلة صور خشب بالورد المجفف"}, {"id": "deco-crescent", "name": "هلال رمضان كريم", "cat": "decor", "desc": "هلال أكريليك بحفر «رمضان كريم» على ستاند خشب.", "imgs": ["deco-crescent.webp"], "alt": "هلال أكريليك رمضان كريم"}, {"id": "deco-ramadan-wood", "name": "لوحة رمضان كريم", "cat": "decor", "desc": "لوحة خشب بتصميم مسجد وهلال ونجمة.", "imgs": ["deco-ramadan-wood.webp"], "alt": "لوحة خشب رمضان كريم"}, {"id": "wallet-d", "name": "محفظة بحفر بورتريه", "cat": "wallets", "desc": "صورة شخصية محفورة على المحفظة بخطوط دقيقة.", "imgs": ["wallet-d.webp"], "alt": "محفظة بحفر بورتريه"}, {"id": "wallet-set2", "name": "طقم محافظ بأسماء عربية", "cat": "wallets", "desc": "أكثر من محفظة بأسماء مختلفة، كل واحدة بحفر خط أنيق.", "imgs": ["wallet-set2.webp"], "alt": "طقم محافظ بحفر أسماء عربية"}, {"id": "box-a", "name": "بوكس محفظة وساعة وعطر", "cat": "boxes", "desc": "محفظة بحفر الاسم وساعة وعطر ووردة، مرتبين في بوكس جاهز للإهداء.", "imgs": ["box-a.webp"], "alt": "بوكس هدايا فيه محفظة وساعة وعطر"}, {"id": "box-e", "name": "بوكس صور وبراويز", "cat": "boxes", "desc": "بوكس خشب فيه براويز وصور وورد مجفف، كل حاجة متنسقة جوه.", "imgs": ["box-e.webp"], "alt": "بوكس هدايا فيه براويز وصور"}, {"id": "box-f", "name": "بوكس ساعة وصور", "cat": "boxes", "desc": "ساعة وبراويز صور في بوكس واحد، للذكرى اللي عايز تحتفل بيها.", "imgs": ["box-f.webp"], "alt": "بوكس هدايا فيه ساعة وبراويز صور"}, {"id": "box-c", "name": "بوكس محفظة ومج وعطر", "cat": "boxes", "desc": "محفظة بحفر الاسم ومج وعطر في بوكس واحد. هدية عملية بتتفضل مفتوحة.", "imgs": ["box-c.webp"], "alt": "بوكس هدايا محفظة ومج وعطر"}, {"id": "box-b", "name": "بوكس محفظة وحزام وساعة", "cat": "boxes", "desc": "طقم رجالي كامل: محفظة وحزام وساعة، كلهم بحفر الاسم.", "imgs": ["box-b.webp"], "alt": "بوكس هدايا رجالي محفظة وحزام وساعة"}, {"id": "box-d", "name": "بوكس محفظة وساعة", "cat": "boxes", "desc": "محفظة بحفر الاسم وساعة وعطر في بوكس هدية مرتب.", "imgs": ["box-d.webp"], "alt": "بوكس هدايا محفظة وساعة وعطر"}, {"id": "men-pens", "name": "بنس بحفر اسم", "cat": "men", "desc": "بنس معدني بحفر اسم بخط عربي واضح.", "imgs": ["men-pens.webp"], "alt": "بنس معدني بحفر اسم"}, {"id": "deco-crescent-names", "name": "هلال بحفر أسماء", "cat": "decor", "desc": "هلال خشب بحفر الأسماء وشمع صغيرة على ستاند.", "imgs": ["deco-crescent-names.webp"], "alt": "هلال خشب بحفر أسماء"}, {"id": "acc-keychain-rose", "name": "ميدالية بحفر الاسم", "cat": "chains", "desc": "اسم محفور على ميدالية، تتحط على المفتاح أو الشنطة.", "imgs": ["acc-keychain-rose.webp"], "alt": "ميدالية أكريليك وردة بحفر اسم"}, {"id": "men-rings-engraved", "name": "خواتم بحفر الأسماء", "cat": "men", "desc": "خاتم أو دبل بحفر الأسماء والتاريخ من جوه.", "imgs": ["men-rings-engraved.webp"], "alt": "خواتم بحفر الأسماء والتاريخ"}, {"id": "men-rings-silver", "name": "دبل فضة", "cat": "men", "desc": "دبل فضة بتصميم ناعم، للخطوبة أو الذكرى السنوية.", "imgs": ["men-rings-silver.webp"], "alt": "دبل فضة"}, {"id": "print-canvas", "name": "كولاج صور مطبوعة", "cat": "frames", "desc": "صورك مطبوعة ومترتبة على الحيطة كوحدة واحدة.", "imgs": ["print-canvas.webp"], "alt": "كانفس كولاج صور"}, {"id": "acc-keychain-photos", "name": "ميداليات صور", "cat": "chains", "desc": "ميداليات فيها صور صغيرة، تختار الصور والعدد للتوزيع في المناسبات.", "imgs": ["acc-keychain-photos.webp"], "alt": "ميداليات صور"}, {"id": "men-lighter", "name": "ولاعة بحفر اسم", "cat": "men", "desc": "ولاعة بحفر الاسم وإطار ذهبي.", "imgs": ["men-lighter.webp"], "alt": "ولاعة بحفر اسم وإطار ذهبي"}, {"id": "men-bracelet", "name": "إسوارة رجالي", "cat": "men", "desc": "إسوارة ستانلس بحفر أو طباعة صورة، بتتلبس كل يوم.", "imgs": ["men-bracelet.webp"], "alt": "إسوارة رجالي بحفر"}, {"id": "men-lighter-big", "name": "ولاعة بحفر كبير", "cat": "men", "desc": "ولاعة بحفر اسم بخط كبير وتفاصيل ذهبية.", "imgs": ["men-lighter-big.webp"], "alt": "ولاعة بحفر اسم كبير"}, {"id": "wallet-f", "name": "محافظ مع صور", "cat": "wallets", "desc": "محفظة بحفر الاسم وصورة الشخص على الوش التاني.", "imgs": ["wallet-f.webp"], "alt": "محافظ بحفر اسم وصورة"}, {"id": "box-h", "name": "بوكس ترمس ومج", "cat": "boxes", "desc": "ترمس ومج مطبوعين باسم أو صورة، في بوكس هدية.", "imgs": ["box-h.webp"], "alt": "بوكس هدايا فيه ترمس ومج مطبوعين"}, {"id": "print-wrapped", "name": "تغليف هدايا", "cat": "frames", "desc": "تغليف بشريط وكرت، بيكمّل الهدية ويوصلها جاهزة.", "imgs": ["print-wrapped.webp"], "alt": "تغليف هدايا بشريط"}, {"id": "box-g", "name": "بوكس محفظة وساعة وترمس", "cat": "boxes", "desc": "محفظة وساعة وترمس بحفر الاسم، في بوكس هدية.", "imgs": ["box-g.webp"], "alt": "بوكس هدايا محفظة وساعة وترمس"}, {"id": "mug-set", "name": "طقم ترمس", "cat": "mugs", "desc": "طقم ترمس بحفر الاسم، مناسب للفريق أو الهدايا الجماعية.", "imgs": ["mug-set.webp"], "alt": "طقم ترمس بحفر الاسم"}, {"id": "men-belt", "name": "حزام جلد بحفر الاسم", "cat": "men", "desc": "حزام جلد بحفر الاسم، ومقاسه بيتظبط حسب الطلب.", "imgs": ["men-belt.webp"], "alt": "حزام جلد بحفر اسم"}, {"id": "acc-keychain-pink", "name": "ميدالية اسم وردي", "cat": "chains", "desc": "ميدالية أكريليك وردي بحفر الاسم، هدية صغيرة مع أي حاجة.", "imgs": ["acc-keychain-pink.webp"], "alt": "ميدالية أكريليك وردي بحفر اسم"}, {"id": "wallet-e", "name": "محافظ بألوان مختلفة", "cat": "wallets", "desc": "نفس الحفر بدرجات جلد مختلفة، تختار اللون اللي يناسبه.", "imgs": ["wallet-e.webp"], "alt": "محافظ جلد بألوان مختلفة"}, {"id": "mug-couple", "name": "مجات كابلز", "cat": "mugs", "desc": "مجين بحفر الأسماء بشكل كارتوني لطيف، بيكملوا بعض.", "imgs": ["mug-couple.webp"], "alt": "مجين كابلز بحفر الأسماء"}, {"id": "deco-mirror", "name": "مراية سحرية", "cat": "decor", "desc": "مراية بتعرض صورة أو رسالة لما النور ييجي عليها. تحفة على التسريحة.", "imgs": ["deco-mirror.webp"], "alt": "مراية سحرية بإضاءة وصورة"}, {"id": "wallet-a", "name": "محفظة جلد بحفر اسم ورسمة", "cat": "wallets", "desc": "محفظة جلد بحفر الاسم مع رسمة كرتونية على الغطا. الحفر ثابت مش بيتشال.", "imgs": ["wallet-a.webp"], "alt": "محفظة جلد بحفر اسم ورسمة"}, {"id": "bouquet-natural", "name": "بوكيه ورد طبيعي", "cat": "bouquets", "desc": "ورد طبيعي متنسّق بإيد ومتغلّف بشكل أنيق، بيوصل طازة.", "imgs": ["bouquet-natural.webp"], "alt": "بوكيه ورد طبيعي"}, {"id": "bouquet-satin-red", "name": "بوكيه ورد ستان", "cat": "bouquets", "desc": "ورد ستان أحمر بتغليف أسود وشريط، بيفضل شكله زي أول يوم.", "imgs": ["bouquet-satin-red.webp"], "alt": "بوكيه ورد ستان أحمر"}, {"id": "print-notebook", "name": "نوتة الذكريات", "cat": "frames", "desc": "نوتة سلك بغلاف مطبوع حسب الطلب، تختار الرسمة والاسم.", "imgs": ["print-notebook.webp"], "alt": "نوتة ذكريات بغلاف مطبوع"}, {"id": "bouquet-photo-sticks", "hidden": true, "name": "بوكيه صور على أعواد خشب", "cat": "bouquets", "desc": "ورد مجفف وفي وسطه صور صغيرة على أعواد خشب. الورد والذكرى في هدية واحدة.", "imgs": ["bouquet-photo-sticks.webp"], "alt": "بوكيه صور على أعواد خشب"}, {"id": "mug-xmas", "name": "مجات رأس السنة", "cat": "mugs", "desc": "مجات برسومات رأس السنة والأسماء، للموسم والتوزيع.", "imgs": ["mug-xmas.webp"], "alt": "مجات رأس السنة"}, {"id": "print-frame-photo", "name": "برواز صور خشبي", "cat": "frames", "desc": "برواز بحجم مناسب لصورة واحدة كبيرة، خشب أو أسود.", "imgs": ["print-frame-photo.webp"], "alt": "برواز صور خشبي"}, {"id": "acc-necklace-photo", "name": "سلسلة بحفر اسم وصورة", "cat": "chains", "desc": "ميدالية دائرية بحفر الاسم على وش وصورة على الوش التاني.", "imgs": ["acc-necklace-photo.webp"], "alt": "سلسلة دائرية بحفر اسم وصورة"}, {"id": "mug-magic", "name": "مج سحري حراري", "cat": "mugs", "desc": "مج غامق، وبمجرد ما تحط فيه سخن الصورة أو الاسم بيظهر.", "imgs": ["mug-magic.webp"], "alt": "مجات سحرية ظهرت عليها الصور"}, {"id": "print-frame-engraved", "name": "برواز محفور بجملة", "cat": "frames", "desc": "برواز خشب محفور بالليزر بجملة تختارها ومعاها الصورة.", "imgs": ["print-frame-engraved.webp"], "alt": "برواز خشب محفور بجملة وصورة"}, {"id": "bouquet-71", "name": "بوكيه ورد أبيض ووردي", "cat": "bouquets", "desc": "ورد أبيض ووردي بلون هادي، متغلّف ومتنسّق كهدية.", "imgs": ["bouquet-71.webp"], "alt": "بوكيه ورد أبيض ووردي"}, {"id": "print-collage-frame", "name": "برواز كولاج 30×40", "cat": "frames", "desc": "كل صورك في برواز واحد 30×40، ومعاهم جملة محفورة تحت.", "imgs": ["print-collage-frame.webp"], "alt": "برواز كولاج صور 30×40 بجملة محفورة"}, {"id": "bouquet-photo-white", "hidden": true, "name": "بوكيه صور بالشريط الأبيض", "cat": "bouquets", "desc": "صوركم مطبوعة ومترتبة على شكل بوكيه ورد، متغلّف بشريط ساتان.", "imgs": ["bouquet-photo-white.webp"], "alt": "بوكيه صور متغلّف بشريط أبيض"}, {"id": "bouquet-photo-frame", "hidden": true, "name": "بوكيه صور أزرق مع برواز", "cat": "bouquets", "desc": "بوكيه صور أزرق ومعاه برواز كولاج بنفس الصور.", "imgs": ["bouquet-photo-frame.webp"], "alt": "بوكيه صور أزرق مع برواز كولاج"}, {"id": "bouquet-photo-blue", "hidden": true, "name": "بوكيه صور ستان أزرق", "cat": "bouquets", "desc": "بوكيهين صور بتغليف ستان أزرق، تختار الصور وعددها.", "imgs": ["bouquet-photo-blue.webp"], "alt": "بوكيهين صور ستان أزرق"}];
 const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
 
 </script>
@@ -659,15 +1812,29 @@ const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
     var y = c.getBoundingClientRect().top + window.scrollY - h + 2;
     window.scrollTo({ top: y < 0 ? 0 : y, behavior: 'smooth' });
   }
+  /* الكروت موجودة في HTML ثابت: هنا بنربط السلوك بس، والفلتر بيخفي ويظهر */
+  var cardsById = {}, prodById = {};
+  PRODUCTS.forEach(function (p) { prodById[p.id] = p; });
+  Array.prototype.forEach.call(grid.querySelectorAll('.card'), function (c) {
+    var id = c.getAttribute('data-id'), p = prodById[id];
+    if (!p) return;
+    cardsById[id] = c;
+    var media = c.querySelector('.card-media');
+    var det = c.querySelector('.card-act .btn.line');
+    if (media) media.addEventListener('click', function () { openSheet(p); });
+    if (det) det.addEventListener('click', function () { openSheet(p); });
+  });
   function render(reset) {
     if (reset) state.shown = PAGE;
     if (!state.shown) state.shown = PAGE;
     var list = PRODUCTS.filter(match);
     var shown = list.slice(0, state.shown);
-    grid.innerHTML = '';
-    var frag = document.createDocumentFragment();
-    shown.forEach(function (p) { frag.appendChild(card(p)); });
-    grid.appendChild(frag);
+    var visible = {};
+    shown.forEach(function (p) { visible[p.id] = 1; });
+    PRODUCTS.forEach(function (p) {
+      var c = cardsById[p.id];
+      if (c) c.hidden = !visible[p.id];
+    });
     empty.hidden = list.length > 0;
     grid.hidden = list.length === 0;
     var rest = list.length - shown.length;
@@ -887,56 +2054,6 @@ const PRODUCTS = PRODUCTS_ALL.filter(function(p){return !p.hidden;});
 })();
 
 </script>
-<script data-goatcounter="https://roro7andmade.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
-<script>
-/* GoatCounter events: whatsapp-order + product-open-<id> */
-(function () {
-  function gc(path, title) {
-    var tries = 0;
-    (function go() {
-      if (window.goatcounter && window.goatcounter.count) {
-        window.goatcounter.count({ path: path, title: title || undefined, event: true });
-        return;
-      }
-      if (tries++ < 50) setTimeout(go, 100);
-    })();
-  }
-  function productId(name) {
-    try {
-      for (var i = 0; i < PRODUCTS.length; i++) {
-        if (PRODUCTS[i].name === name) return PRODUCTS[i].id;
-      }
-    } catch (e) {}
-    return "";
-  }
-  document.addEventListener("click", function (e) {
-    var t = e.target;
-    if (!t || !t.closest) return;
-    var a = t.closest('a[href*="wa.me"], a[href*="whatsapp"]');
-    if (a) {
-      var title = "";
-      if (a.id === "cartSend") title = "cart-order";
-      else if (a.id === "sheetWa") {
-        var sn = document.getElementById("sheetName");
-        title = sn ? sn.textContent.trim() : "";
-      } else {
-        var card = a.closest(".card");
-        var h3 = card ? card.querySelector("h3") : null;
-        title = h3 ? h3.textContent.trim() : (a.getAttribute("aria-label") || a.textContent || "").trim();
-      }
-      gc("whatsapp-order", title);
-      return;
-    }
-    var opener = t.closest(".card-media, .card .btn.line");
-    if (!opener) return;
-    var card2 = opener.closest(".card");
-    var h3b = card2 ? card2.querySelector("h3") : null;
-    var nm = h3b ? h3b.textContent.trim() : "";
-    var pid = nm ? productId(nm) : "";
-    gc("product-open-" + (pid || "unknown"), nm || undefined);
-  }, true);
-})();
-</script>
+<script src="reviews.js" defer></script>
 </body>
-</html>
+              </html>
